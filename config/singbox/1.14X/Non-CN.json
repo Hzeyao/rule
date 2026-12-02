@@ -827,6 +827,11 @@
         "outbound": "GitHub"
       },
       {
+        "rule_set": "emby",
+        "action": "route",
+        "outbound": "Fallback"
+      },
+      {
         "rule_set": [
           "ecommerce",
           "socialmedia",
@@ -1002,6 +1007,17 @@
         "format": "binary",
         "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/senshinya/singbox_ruleset/main/rule/{tag}/{tag}.srs",
         "update_interval": "1d"
+      },
+      {
+        "type": "inline",
+        "tag": "emby",
+        "rules": [
+          {
+            "domain_suffix": [
+              "uhdnow.com"
+            ]
+          }
+        ]
       },
       {
         "type": "inline",
