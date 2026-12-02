@@ -961,7 +961,8 @@
             "domain_suffix": [
               "himantou.com",
               "gstatic.com",
-              "googleapis.com"
+              "googleapis.com",
+              "googletagmanager.com"
             ]
           }
         ]
