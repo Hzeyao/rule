@@ -1055,12 +1055,12 @@
         "rules": [
           {
             "domain_suffix": [
+              ".cn",
               "tello.com",
               "console.po0.io",
               "exception.site",
               "quanxiaoha.com",
-              "img.quanxiaoha.com",
-              ".cn"
+              "img.quanxiaoha.com"
             ]
           }
         ]
