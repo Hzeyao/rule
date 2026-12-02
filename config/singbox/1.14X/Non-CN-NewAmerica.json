@@ -97,7 +97,8 @@
                   "geosite-wise",
                   "apple",
                   "apple-cn",
-                  "apple-proxy"
+                  "apple-proxy",
+                  "aliyun"
                 ],
                 "invert": true
               },
@@ -128,7 +129,8 @@
               "geosite-wise",
               "apple",
               "apple-cn",
-              "apple-proxy"
+              "apple-proxy",
+              "aliyun"
             ],
             "invert": true
           },
@@ -177,7 +179,8 @@
                       "geosite-wise",
                       "apple",
                       "apple-cn",
-                      "apple-proxy"
+                      "apple-proxy",
+                      "aliyun"
                     ]
                   }
                 ]
@@ -255,7 +258,8 @@
                   "geosite-wise",
                   "apple",
                   "apple-cn",
-                  "apple-proxy"
+                  "apple-proxy",
+                  "aliyun"
                 ]
               }
             ]
@@ -716,7 +720,8 @@
               "geosite-wise",
               "apple",
               "apple-cn",
-              "apple-proxy"
+              "apple-proxy",
+              "aliyun"
             ]
           }
         ],
@@ -909,7 +914,8 @@
           "telegram",
           "jetbrains",
           "jetbrains-ai",
-          "tencent"
+          "tencent",
+          "aliyun"
         ],
         "type": "remote",
         "format": "binary",
