@@ -730,8 +730,7 @@
               "geosite-wise",
               "apple",
               "apple-cn",
-              "apple-proxy",
-              "aliyun"
+              "apple-proxy"
             ]
           }
         ],
@@ -970,8 +969,7 @@
           "twitch",
           "jetbrains",
           "jetbrains-ai",
-          "tencent",
-          "aliyun"
+          "tencent"
         ],
         "type": "remote",
         "format": "binary",
