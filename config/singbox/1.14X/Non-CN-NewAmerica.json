@@ -97,8 +97,7 @@
                   "geosite-wise",
                   "apple",
                   "apple-cn",
-                  "apple-proxy",
-                  "aliyun"
+                  "apple-proxy"
                 ],
                 "invert": true
               },
@@ -129,8 +128,7 @@
               "geosite-wise",
               "apple",
               "apple-cn",
-              "apple-proxy",
-              "aliyun"
+              "apple-proxy"
             ],
             "invert": true
           },
@@ -179,8 +177,7 @@
                       "geosite-wise",
                       "apple",
                       "apple-cn",
-                      "apple-proxy",
-                      "aliyun"
+                      "apple-proxy"
                     ]
                   }
                 ]
@@ -258,8 +255,7 @@
                   "geosite-wise",
                   "apple",
                   "apple-cn",
-                  "apple-proxy",
-                  "aliyun"
+                  "apple-proxy"
                 ]
               }
             ]
@@ -842,7 +838,7 @@
                 "rule_set": [
                   "geosite-geolocation-cn",
                   "ext-cn-domain",
-                  "tencent"
+                  "tencent",
                 ]
               },
               {
