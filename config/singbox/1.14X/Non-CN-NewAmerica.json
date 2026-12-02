@@ -983,13 +983,13 @@
         "rules": [
           {
             "domain_suffix": [
+              ".cn",
               "console.po0.io",
               "certified-products.fsc.org",
               "exception.site",
               "quanxiaoha.com",
               "img.quanxiaoha.com",
-              "rouzao.com",
-              ".cn"
+              "rouzao.com"
             ]
           }
         ]
