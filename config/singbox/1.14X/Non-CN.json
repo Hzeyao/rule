@@ -516,6 +516,12 @@
       "outbounds": []
     },
     {
+      "tag": "Emby",
+      "type": "selector",
+      "interrupt_exist_connections": true,
+      "outbounds": []
+    },
+    {
       "tag": "HK",
       "type": "selector",
       "interrupt_exist_connections": true,
@@ -829,7 +835,7 @@
       {
         "rule_set": "emby",
         "action": "route",
-        "outbound": "Fallback"
+        "outbound": "Emby"
       },
       {
         "rule_set": [
