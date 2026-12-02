@@ -1033,7 +1033,8 @@
             "domain_suffix": [
               "hizeyao.com",
               "gstatic.com",
-              "googleapis.com"
+              "googleapis.com",
+              "googletagmanager.com"
             ]
           }
         ]
@@ -1056,7 +1057,11 @@
           {
             "domain_suffix": [
               "tello.com",
-              "console.po0.io"
+              "console.po0.io",
+              "exception.site",
+              "javaxuexizhe.cn",
+              "quanxiaoha.com",
+              "img.quanxiaoha.com"
             ]
           }
         ]
