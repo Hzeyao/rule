@@ -522,13 +522,19 @@
       "outbounds": []
     },
     {
+      "tag": "GitHub",
+      "type": "selector",
+      "interrupt_exist_connections": true,
+      "outbounds": []
+    },
+    {
       "tag": "US",
       "type": "selector",
       "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
-      "tag": "JP",
+      "tag": "Fallback",
       "type": "selector",
       "interrupt_exist_connections": true,
       "outbounds": []
@@ -816,11 +822,15 @@
         "outbound": "Google"
       },
       {
+        "rule_set": "gits",
+        "action": "route",
+        "outbound": "GitHub"
+      },
+      {
         "rule_set": [
           "ecommerce",
           "socialmedia",
-          "forum",
-          "gits"
+          "forum"
         ],
         "action": "route",
         "outbound": "US"
@@ -831,7 +841,7 @@
           "gfwlist-custom-ips"
         ],
         "action": "route",
-        "outbound": "JP"
+        "outbound": "Fallback"
       },
       {
         "type": "logical",
