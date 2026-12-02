@@ -1056,7 +1056,8 @@
           {
             "domain_suffix": [
               "tello.com",
-              "console.po0.io"
+              "console.po0.io",
+              "exception.site"
             ]
           }
         ]
