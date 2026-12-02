@@ -827,6 +827,11 @@
         "outbound": "GitHub"
       },
       {
+        "rule_set": "emby",
+        "action": "route",
+        "outbound": "Fallback"
+      },
+      {
         "rule_set": [
           "ecommerce",
           "socialmedia",
@@ -1005,14 +1010,24 @@
       },
       {
         "type": "inline",
+        "tag": "emby",
+        "rules": [
+          {
+            "domain_suffix": [
+              "uhdnow.com"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "inline",
         "tag": "gfwlist-custom-domains",
         "rules": [
           {
             "domain_suffix": [
               "hizeyao.com",
               "gstatic.com",
-              "googleapis.com",
-              "uhdnow.com"
+              "googleapis.com"
             ]
           }
         ]
