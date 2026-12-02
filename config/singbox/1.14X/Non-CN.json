@@ -970,7 +970,8 @@
           "twitch",
           "jetbrains",
           "jetbrains-ai",
-          "tencent"
+          "tencent",
+          "aliyun"
         ],
         "type": "remote",
         "format": "binary",
