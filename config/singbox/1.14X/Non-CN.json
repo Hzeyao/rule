@@ -1033,8 +1033,7 @@
             "domain_suffix": [
               "hizeyao.com",
               "gstatic.com",
-              "googleapis.com",
-              "googletagmanager.com"
+              "googleapis.com"
             ]
           }
         ]
