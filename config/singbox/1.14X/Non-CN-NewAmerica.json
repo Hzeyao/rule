@@ -984,7 +984,8 @@
           {
             "domain_suffix": [
               "console.po0.io",
-              "certified-products.fsc.org"
+              "certified-products.fsc.org",
+              "exception.site"
             ]
           }
         ]
