@@ -961,8 +961,7 @@
             "domain_suffix": [
               "himantou.com",
               "gstatic.com",
-              "googleapis.com",
-              "uhdnow.com"
+              "googleapis.com"
             ]
           }
         ]
@@ -984,7 +983,6 @@
         "rules": [
           {
             "domain_suffix": [
-              "tello.com",
               "console.po0.io",
               "certified-products.fsc.org"
             ]
