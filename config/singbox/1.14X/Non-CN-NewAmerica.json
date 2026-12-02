@@ -508,7 +508,7 @@
       ]
     },
     {
-      "tag": "动画疯",
+      "tag": "Bahamut",
       "type": "selector",
       "interrupt_exist_connections": true,
       "outbounds": [
@@ -516,7 +516,7 @@
       ]
     },
     {
-      "tag": "社交媒体",
+      "tag": "US",
       "type": "selector",
       "interrupt_exist_connections": true,
       "outbounds": [
@@ -524,7 +524,7 @@
       ]
     },
     {
-      "tag": "漏网之鱼",
+      "tag": "Fallback",
       "type": "selector",
       "interrupt_exist_connections": true,
       "outbounds": [
@@ -741,7 +741,7 @@
       {
         "rule_set": "bahamut",
         "action": "route",
-        "outbound": "动画疯"
+        "outbound": "Bahamut"
       },
       {
         "rule_set": [
@@ -792,7 +792,7 @@
           "forum"
         ],
         "action": "route",
-        "outbound": "社交媒体"
+        "outbound": "US"
       },
       {
         "rule_set": [
@@ -800,7 +800,7 @@
           "gfwlist-custom-ips"
         ],
         "action": "route",
-        "outbound": "漏网之鱼"
+        "outbound": "Fallback"
       },
       {
         "type": "logical",
