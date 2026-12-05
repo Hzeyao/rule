@@ -105,12 +105,12 @@
                     "rules": [
                       {
                         "rule_set": [
-                        	"ext-cn-list",
-                        	"geosite-wise",
-													"apple-proxy",
-													"apple",
-													"apple-cn",
-													"tencent"
+                          "ext-cn-list",
+                          "geosite-wise",
+                          "apple-proxy",
+                          "apple",
+                          "apple-cn",
+                          "tencent"
                         ]
                       }
                     ]
@@ -121,32 +121,32 @@
               {
                 "rule_set": [
                   "gfwlist-custom-domains",
-									"speedtest",
-									"bahamut",
-									"crypto",
-									"youtube",
-									"netflix",
-									"google",
-									"googlefcm",
-									"paypal",
-									"tiktok",
-									"microsoft",
-									"microsoft-cn",
-									"socialmedia",
-									"ecommerce",
-									"forum",
-									"onedrive",
-									"gits",
+                  "speedtest",
+                  "bahamut",
+                  "crypto",
+                  "youtube",
+                  "netflix",
+                  "google",
+                  "googlefcm",
+                  "paypal",
+                  "tiktok",
+                  "microsoft",
+                  "microsoft-cn",
+                  "socialmedia",
+                  "ecommerce",
+                  "forum",
+                  "onedrive",
+                  "gits",
                   "ai",
-									"pikpak",
-									"telegram",
-									"viu",
-									"ViuTV",
-									"twitch",
-									"jetbrains",
-									"jetbrains-ai",
-									"MicrosoftEdge",
-									"emby"
+                  "pikpak",
+                  "telegram",
+                  "viu",
+                  "ViuTV",
+                  "twitch",
+                  "jetbrains",
+                  "jetbrains-ai",
+                  "MicrosoftEdge",
+                  "emby"
                 ]
               }
             ]
@@ -177,12 +177,12 @@
                 "rules": [
                   {
                     "rule_set": [
-                	    "ext-cn-list",
-                    	"geosite-wise",
-											"apple-proxy",
-											"apple",
-											"apple-cn",
-											"tencent"
+                      "ext-cn-list",
+                      "geosite-wise",
+                      "apple-proxy",
+                      "apple",
+                      "apple-cn",
+                      "tencent"
                     ]
                   }
                 ]
@@ -193,32 +193,32 @@
           {
             "rule_set": [
               "gfwlist-custom-domains",
-							"speedtest",
-							"bahamut",
-							"crypto",
-							"youtube",
-							"netflix",
-							"google",
-							"googlefcm",
-							"paypal",
-							"tiktok",
-							"microsoft",
-							"microsoft-cn",
-							"socialmedia",
-							"ecommerce",
-							"forum",
-							"onedrive",
-							"gits",
+              "speedtest",
+              "bahamut",
+              "crypto",
+              "youtube",
+              "netflix",
+              "google",
+              "googlefcm",
+              "paypal",
+              "tiktok",
+              "microsoft",
+              "microsoft-cn",
+              "socialmedia",
+              "ecommerce",
+              "forum",
+              "onedrive",
+              "gits",
               "ai",
-							"pikpak",
-							"telegram",
-							"viu",
-							"ViuTV",
-							"twitch",
-							"jetbrains",
-							"jetbrains-ai",
-							"MicrosoftEdge",
-							"emby"
+              "pikpak",
+              "telegram",
+              "viu",
+              "ViuTV",
+              "twitch",
+              "jetbrains",
+              "jetbrains-ai",
+              "MicrosoftEdge",
+              "emby"
             ]
           }
         ],
@@ -255,12 +255,12 @@
                     "rules": [
                       {
                         "rule_set": [
-													"ext-cn-list",
-													"geosite-wise",
-													"apple-proxy",
-													"apple",
-													"apple-cn",
-													"tencent"
+                          "ext-cn-list",
+                          "geosite-wise",
+                          "apple-proxy",
+                          "apple",
+                          "apple-cn",
+                          "tencent"
                         ]
                       }
                     ]
@@ -305,38 +305,38 @@
                   {
                     "rule_set": [
                       "gfwlist-custom-domains",
-                	    "ext-cn-list",
-                    	"geosite-wise",
-											"apple-proxy",
-											"apple",
-											"apple-cn",
-											"tencent",
-											"speedtest",
-											"bahamut",
-											"crypto",
-											"youtube",
-											"netflix",
-											"google",
-											"googlefcm",
-											"paypal",
-											"tiktok",
-											"microsoft",
-											"microsoft-cn",
-											"socialmedia",
-											"ecommerce",
-											"forum",
-											"onedrive",
-											"gits",
-											"ai",
-											"pikpak",
-											"telegram",
-											"viu",
-											"ViuTV",
-											"twitch",
-											"jetbrains",
-											"jetbrains-ai",
-											"MicrosoftEdge",
-											"emby"
+                      "ext-cn-list",
+                      "geosite-wise",
+                      "apple-proxy",
+                      "apple",
+                      "apple-cn",
+                      "tencent",
+                      "speedtest",
+                      "bahamut",
+                      "crypto",
+                      "youtube",
+                      "netflix",
+                      "google",
+                      "googlefcm",
+                      "paypal",
+                      "tiktok",
+                      "microsoft",
+                      "microsoft-cn",
+                      "socialmedia",
+                      "ecommerce",
+                      "forum",
+                      "onedrive",
+                      "gits",
+                      "ai",
+                      "pikpak",
+                      "telegram",
+                      "viu",
+                      "ViuTV",
+                      "twitch",
+                      "jetbrains",
+                      "jetbrains-ai",
+                      "MicrosoftEdge",
+                      "emby"
                     ],
                     "invert": true
                   },
@@ -379,12 +379,12 @@
                 "rules": [
                   {
                     "rule_set": [
-                    	"ext-cn-list",
-                    	"geosite-wise",
-											"apple-proxy",
-											"apple",
-											"apple-cn",
-											"tencent"
+                      "ext-cn-list",
+                      "geosite-wise",
+                      "apple-proxy",
+                      "apple",
+                      "apple-cn",
+                      "tencent"
                     ]
                   }
                 ]
@@ -430,31 +430,31 @@
                 "rule_set": [
                   "gfwlist-custom-domains",
                   "speedtest",
-									"bahamut",
-									"crypto",
-									"youtube",
-									"netflix",
-									"google",
-									"googlefcm",
-									"paypal",
-									"tiktok",
-									"microsoft",
-									"microsoft-cn",
-									"socialmedia",
-									"ecommerce",
-									"forum",
-									"onedrive",
-									"gits",
-			            "ai",
-									"pikpak",
-									"telegram",
-									"viu",
-									"ViuTV",
-									"twitch",
-									"jetbrains",
-									"jetbrains-ai",
-									"MicrosoftEdge",
-									"emby"
+                  "bahamut",
+                  "crypto",
+                  "youtube",
+                  "netflix",
+                  "google",
+                  "googlefcm",
+                  "paypal",
+                  "tiktok",
+                  "microsoft",
+                  "microsoft-cn",
+                  "socialmedia",
+                  "ecommerce",
+                  "forum",
+                  "onedrive",
+                  "gits",
+                  "ai",
+                  "pikpak",
+                  "telegram",
+                  "viu",
+                  "ViuTV",
+                  "twitch",
+                  "jetbrains",
+                  "jetbrains-ai",
+                  "MicrosoftEdge",
+                  "emby"
                 ],
                 "invert": true
               },
@@ -535,8 +535,8 @@
         "match_response": "local-answer",
         "response_rcode": "NOERROR",
         "rule_set": "geoip-cn",
-				"action": "route",
-				"server": "local",
+        "action": "route",
+        "server": "local",
         "race": true
       },
       {
@@ -548,11 +548,11 @@
         "action": "predefined",
         "rcode": "NOERROR"
       },
-			{
-			  "action": "route",
-			  "server": "remote",
-			  "speculative": true
-			}
+      {
+        "action": "route",
+        "server": "remote",
+        "speculative": true
+      }
     ],
     "final": "remote",
     "cache_capacity": 8192,
@@ -905,8 +905,8 @@
       },
       {
         "rule_set": [
-					"custom-direct-domains",
-					"custom-direct-ips"
+          "custom-direct-domains",
+          "custom-direct-ips",
           "geosite-wise",
           "apple",
           "apple-cn",
@@ -988,7 +988,7 @@
       {
         "rule_set": [
           "telegram",
-          "geoip-telegram"
+          "telegram-ip"
         ],
         "action": "route",
         "outbound": "Telegram"
@@ -1088,7 +1088,7 @@
       }
     ],
     "rule_set": [
-    	{
+      {
         "tag": [
           "private",
           "adrules",
@@ -1184,6 +1184,17 @@
         "format": "binary",
         "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/tmby/sing-box-dns-filter/refs/heads/main/geosite-dnsblock.srs",
         "update_interval": "1d"
+      },
+      {
+        "type": "inline",
+        "tag": "emby",
+        "rules": [
+          {
+            "domain_suffix": [
+              "uhdnow.com"
+            ]
+          }
+        ]
       },
       {
         "type": "inline",
