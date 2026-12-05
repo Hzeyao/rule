@@ -105,7 +105,7 @@
                     "rules": [
                       {
                         "rule_set": [
-                          "ext-cn-list",
+                          "ext-cn-domain",
                           "geosite-wise",
                           "apple-proxy",
                           "apple",
@@ -177,7 +177,7 @@
                 "rules": [
                   {
                     "rule_set": [
-                      "ext-cn-list",
+                      "ext-cn-domain",
                       "geosite-wise",
                       "apple-proxy",
                       "apple",
@@ -255,7 +255,7 @@
                     "rules": [
                       {
                         "rule_set": [
-                          "ext-cn-list",
+                          "ext-cn-domain",
                           "geosite-wise",
                           "apple-proxy",
                           "apple",
@@ -305,7 +305,7 @@
                   {
                     "rule_set": [
                       "gfwlist-custom-domains",
-                      "ext-cn-list",
+                      "ext-cn-domain",
                       "geosite-wise",
                       "apple-proxy",
                       "apple",
@@ -379,7 +379,7 @@
                 "rules": [
                   {
                     "rule_set": [
-                      "ext-cn-list",
+                      "ext-cn-domain",
                       "geosite-wise",
                       "apple-proxy",
                       "apple",
