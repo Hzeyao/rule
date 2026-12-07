@@ -144,7 +144,9 @@
                   "jetbrains-ai",
                   "geosite-jetbrains@cn",
                   "MicrosoftEdge",
-                  "emby"
+                  "emby",
+                  "geosite-nodeseek",
+                  "geosite-linuxdo"
                 ]
               }
             ]
@@ -217,7 +219,9 @@
               "jetbrains-ai",
               "geosite-jetbrains@cn",
               "MicrosoftEdge",
-              "emby"
+              "emby",
+              "geosite-nodeseek",
+              "geosite-linuxdo"
             ]
           }
         ],
@@ -336,7 +340,9 @@
                       "jetbrains-ai",
                       "geosite-jetbrains@cn",
                       "MicrosoftEdge",
-                      "emby"
+                      "emby",
+                      "geosite-nodeseek",
+                      "geosite-linuxdo"
                     ],
                     "invert": true
                   },
@@ -455,7 +461,9 @@
                   "jetbrains-ai",
                   "geosite-jetbrains@cn",
                   "MicrosoftEdge",
-                  "emby"
+                  "emby",
+                  "geosite-nodeseek",
+                  "geosite-linuxdo"
                 ],
                 "invert": true
               },
