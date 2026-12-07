@@ -638,6 +638,13 @@
     },
     {
       "type": "selector",
+      "tag": "Bahamut",
+      "outbounds": [
+      	"Proxy"
+      ]
+    },
+    {
+      "type": "selector",
       "tag": "Microsoft",
       "outbounds": [
       	"Proxy"
@@ -957,6 +964,11 @@
         "outbound": "Tiktok"
       },
       {
+        "rule_set": "bahamut",
+        "action": "route",
+        "outbound": "Bahamut"
+      },
+      {
         "rule_set": [
           "microsoft",
           "MicrosoftEdge",
@@ -993,7 +1005,6 @@
         "rule_set": [
           "gfwlist-custom-domains",
           "gfwlist-custom-ips",
-          "bahamut",
           "crypto"
         ],
         "action": "route",
