@@ -103,6 +103,7 @@
                       {
                         "rule_set": [
                           "ext-cn-domain",
+                          "apns",
                           "apple-proxy",
                           "apple",
                           "apple-cn",
@@ -170,6 +171,7 @@
                   {
                     "rule_set": [
                       "ext-cn-domain",
+                      "apns",
                       "apple-proxy",
                       "apple",
                       "apple-cn",
@@ -243,6 +245,7 @@
                       {
                         "rule_set": [
                           "ext-cn-domain",
+                          "apns",
                           "apple-proxy",
                           "apple",
                           "apple-cn",
@@ -292,6 +295,7 @@
                     "rule_set": [
                       "gfwlist-custom-domains",
                       "ext-cn-domain",
+                      "apns",
                       "apple-proxy",
                       "apple",
                       "apple-cn",
@@ -361,6 +365,7 @@
                   {
                     "rule_set": [
                       "ext-cn-domain",
+                      "apns",
                       "apple-proxy",
                       "apple",
                       "apple-cn",
@@ -735,7 +740,10 @@
                     "mode": "or",
                     "rules": [
                       {
-                        "rule_set": "apple"
+                        "rule_set": [
+                          "apns",
+                          "apple"
+                        ]
                       }
                     ]
                   }
@@ -784,7 +792,10 @@
                         "mode": "or",
                         "rules": [
                           {
-                            "rule_set": "apple"
+                            "rule_set": [
+                              "apns",
+                              "apple"
+                            ]
                           }
                         ]
                       }
@@ -883,6 +894,7 @@
         "rule_set": [
           "custom-direct-domains",
           "custom-direct-ips",
+          "apns",
           "apple",
           "apple-cn",
           "apple-proxy",
