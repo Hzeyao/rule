@@ -65,10 +65,7 @@
         "server": "local"
       },
       {
-        "rule_set": [
-          "geosite-dnsblock",
-          "adrules"
-        ],
+        "rule_set": "geosite-dnsblock",
         "action": "predefined",
         "rcode": "NXDOMAIN"
       },
