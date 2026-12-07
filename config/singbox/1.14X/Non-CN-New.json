@@ -104,6 +104,7 @@
                         "rule_set": [
                           "ext-cn-domain",
                           "geosite-wise",
+                          "apns",
                           "apple-proxy",
                           "apple",
                           "apple-cn",
@@ -179,6 +180,7 @@
                     "rule_set": [
                       "ext-cn-domain",
                       "geosite-wise",
+                      "apns",
                       "apple-proxy",
                       "apple",
                       "apple-cn",
@@ -260,6 +262,7 @@
                         "rule_set": [
                           "ext-cn-domain",
                           "geosite-wise",
+                          "apns",
                           "apple-proxy",
                           "apple",
                           "apple-cn",
@@ -310,6 +313,7 @@
                       "gfwlist-custom-domains",
                       "ext-cn-domain",
                       "geosite-wise",
+                      "apns",
                       "apple-proxy",
                       "apple",
                       "apple-cn",
@@ -387,6 +391,7 @@
                     "rule_set": [
                       "ext-cn-domain",
                       "geosite-wise",
+                      "apns",
                       "apple-proxy",
                       "apple",
                       "apple-cn",
@@ -769,7 +774,10 @@
                     "mode": "or",
                     "rules": [
                       {
-                        "rule_set": "apple"
+                        "rule_set": [
+                          "apns",
+                          "apple"
+                        ]
                       }
                     ]
                   }
@@ -818,7 +826,10 @@
                         "mode": "or",
                         "rules": [
                           {
-                            "rule_set": "apple"
+                            "rule_set": [
+                              "apns",
+                              "apple"
+                            ]
                           }
                         ]
                       }
@@ -918,6 +929,7 @@
           "custom-direct-domains",
           "custom-direct-ips",
           "geosite-wise",
+          "apns",
           "apple",
           "apple-cn",
           "apple-proxy",
@@ -1117,6 +1129,7 @@
           "socialmedia",
           "ecommerce",
           "forum",
+          "apns",
           "apple-proxy",
           "apple",
           "apple-cn",
