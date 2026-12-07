@@ -1152,6 +1152,7 @@
           {
             "domain_suffix": [
               ".cn",
+              "localhost.weixin.qq.com",
               "tello.com",
               "exception.site",
               "quanxiaoha.com",
