@@ -117,7 +117,6 @@
               {
                 "rule_set": [
                   "gfwlist-custom-domains",
-                  "speedtest",
                   "bahamut",
                   "crypto",
                   "youtube",
@@ -185,7 +184,6 @@
           {
             "rule_set": [
               "gfwlist-custom-domains",
-              "speedtest",
               "bahamut",
               "crypto",
               "youtube",
@@ -298,7 +296,6 @@
                       "apple",
                       "apple-cn",
                       "tencent",
-                      "speedtest",
                       "bahamut",
                       "crypto",
                       "youtube",
@@ -412,7 +409,6 @@
               {
                 "rule_set": [
                   "gfwlist-custom-domains",
-                  "speedtest",
                   "bahamut",
                   "crypto",
                   "youtube",
@@ -594,62 +590,79 @@
     {
       "type": "selector",
       "tag": "Google",
-      "outbounds": []
+      "outbounds": [
+      	"Proxy"
+      ]
     },
     {
       "type": "selector",
       "tag": "Youtube",
-      "outbounds": []
+      "outbounds": [
+      	"Proxy"
+      ]
     },
     {
       "type": "selector",
       "tag": "AI",
-      "outbounds": []
+      "outbounds": [
+      	"Proxy"
+      ]
     },
     {
       "type": "selector",
       "tag": "Telegram",
-      "outbounds": []
+      "outbounds": [
+      	"Proxy"
+      ]
     },
     {
       "type": "selector",
       "tag": "Twitch",
-      "outbounds": []
+      "outbounds": [
+      	"Proxy"
+      ]
     },
     {
       "type": "selector",
       "tag": "Netflix",
-      "outbounds": []
+      "outbounds": [
+      	"Proxy"
+      ]
     },
     {
       "type": "selector",
       "tag": "Tiktok",
-      "outbounds": []
+      "outbounds": [
+      	"Proxy"
+      ]
     },
     {
       "type": "selector",
       "tag": "Microsoft",
-      "outbounds": []
-    },
-    {
-      "type": "selector",
-      "tag": "Speedtest",
-      "outbounds": []
+      "outbounds": [
+      	"Proxy"
+      ]
     },
     {
       "type": "selector",
       "tag": "GitHub",
-      "outbounds": []
+      "outbounds": [
+      	"Proxy"
+      ]
     },
     {
       "type": "selector",
       "tag": "US",
-      "outbounds": []
+      "outbounds": [
+      	"Proxy"
+      ]
     },
     {
       "type": "selector",
       "tag": "Fallback",
-      "outbounds": []
+      "outbounds": [
+      	"Proxy"
+      ]
     },
     {
       "type": "direct",
@@ -916,11 +929,6 @@
         "outbound": "AI"
       },
       {
-        "rule_set": "speedtest",
-        "action": "route",
-        "outbound": "Speedtest"
-      },
-      {
         "rule_set": [
           "telegram",
           "telegram-ip"
@@ -1017,7 +1025,6 @@
           "private",
           "adrules",
           "ai",
-          "speedtest",
           "bahamut",
           "crypto",
           "youtube",
