@@ -1291,7 +1291,6 @@
     },
     "clash_api": {
       "external_controller": "0.0.0.0:9095",
-      "secret": "4p4v120e4n6s6v34",
       "default_mode": "Non-CN"
     }
   },
