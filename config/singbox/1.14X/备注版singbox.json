@@ -1,0 +1,733 @@
+{
+  "dns": {
+    "rules": [
+      {
+        "preferred_by": "local",
+        "action": "route",
+        "server": "local"
+      },
+      {
+        "domain": [
+          "localhost"
+        ],
+        "domain_suffix": [
+          ".local",
+          ".lan",
+          ".localdomain",
+          ".home.arpa",
+          ".internal",
+          ".intranet"
+        ],
+        "action": "route",
+        "server": "local"
+      },
+      {
+        "domain": [
+          "lancache.steamcontent.com"
+        ],
+        "action": "route",
+        "server": "local"
+      },
+      // 这里的规则是拒绝外网的规则集使用ipv6
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "query_type": [
+              "AAAA",
+              "HTTPS",
+              "SVCB"
+            ]
+          },
+          {
+            "type": "logical",
+            "mode": "and",
+            "rules": [
+              {
+                "clash_mode": "Direct",
+                "invert": true
+              },
+              {
+                "rule_set": "custom-direct-domains",
+                "invert": true
+              },
+              {
+                "type": "logical",
+                "mode": "or",
+                "rules": [
+                  {
+                    "type": "logical",
+                    "mode": "or",
+                    "rules": [
+                    	// 这里的条件只有在直连的路由下，选择只有域名的情况下需要再这里添加，如果直连规则集允许使用ipv6通信，需要在这里添加
+                      {
+                        "rule_set": [
+                          "geosite-wise",
+                          "apple",
+                          "ext-cn-list",
+                          "tencent",
+                          "apple-cn"
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "invert": true
+              },
+              // 这里的条件只要满足只有域名，添加的规则集都要放进去，理论上面这里放的是不允许ipv6查询的代理规则集
+              {
+                "rule_set": [
+                  "gfwlist-custom-domains",
+                  "geosite-wise",
+                  "apple",
+                  "ext-cn-list",
+                  "tencent",
+                  "apple-cn",
+                  "ai",
+                  "telegram"
+                ]
+              }
+            ]
+          }
+        ],
+        "action": "predefined",
+        "rcode": "NOERROR"
+      },
+      // 这里的规则是判断哪些规则集需要通过remote查询，只有ipv4
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "clash_mode": "Direct",
+            "invert": true
+          },
+          {
+            "rule_set": "custom-direct-domains",
+            "invert": true
+          },
+          {
+            "type": "logical",
+            "mode": "or",
+            "rules": [
+              {
+                "type": "logical",
+                "mode": "or",
+                "rules": [
+                	// 这里的条件和上面的规则同步，控制是否通过外网查询dns
+                  {
+                    "rule_set": [
+                      "geosite-wise",
+                      "apple",
+                      "ext-cn-list",
+                      "tencent",
+                      "apple-cn"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "invert": true
+          },
+          // 这里的规则其实也是可以去除选择了直连路由的规则集，因为上面的判已经包含了
+          {
+            "rule_set": [
+              "gfwlist-custom-domains",
+              "geosite-wise",
+              "apple",
+              "ext-cn-list",
+              "tencent",
+              "apple-cn",
+              "ai",
+              "telegram"
+            ]
+          }
+        ],
+        "action": "route",
+        "server": "remote"
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "query_type": "AAAA"
+          },
+          {
+            "default_interface_address": [
+              "2000::/3"
+            ],
+            "invert": true
+          },
+          {
+            "type": "logical",
+            "mode": "or",
+            "rules": [
+              {
+                "clash_mode": "Direct"
+              },
+              // 这里的规则是直连路由下，选择里只有域名的情况下添加
+              {
+                "type": "logical",
+                "mode": "or",
+                "rules": [
+                  {
+                    "type": "logical",
+                    "mode": "or",
+                    "rules": [
+                      {
+                        "rule_set": [
+                          "geosite-wise",
+                          "apple",
+                          "ext-cn-list",
+                          "tencent",
+                          "apple-cn"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "logical",
+                "mode": "and",
+                "rules": [
+                  {
+                    "clash_mode": "Global",
+                    "invert": true
+                  },
+                  {
+                    "rule_set": "custom-direct-domains"
+                  }
+                ]
+              },
+              {
+                "type": "logical",
+                "mode": "and",
+                "rules": [
+                  {
+                    "clash_mode": "GFWList"
+                  },
+                  {
+                    "rule_set": [
+                      "gfwlist",
+                      "gfwlist-custom-domains"
+                    ],
+                    "invert": true
+                  }
+                ]
+              },
+              {
+                "type": "logical",
+                "mode": "and",
+                "rules": [
+                  {
+                    "clash_mode": "Non-CN"
+                  },
+                  // 这里的规则是所有规则集只要选择只有域名的情况下都需要添加
+                  {
+                    "rule_set": [
+                      "gfwlist-custom-domains",
+                      "geosite-wise",
+                      "apple",
+                      "ext-cn-list",
+                      "tencent",
+                      "apple-cn",
+                      "ai",
+                      "telegram"
+                    ],
+                    "invert": true
+                  },
+                  {
+                    "type": "logical",
+                    "mode": "or",
+                    "rules": [
+                      {
+                        "rule_set": "geosite-geolocation-cn"
+                      },
+                      {
+                        "domain_suffix": [
+                          "steamcontent.com"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "action": "predefined",
+        "rcode": "NOERROR"
+      },
+      {
+        "type": "logical",
+        "mode": "or",
+        "rules": [
+          {
+            "clash_mode": "Direct"
+          },
+          {
+            "type": "logical",
+            "mode": "or",
+            "rules": [
+            	// 这里的规则是直连路由下的，选择了只有域名的情况下添加
+              {
+                "type": "logical",
+                "mode": "or",
+                "rules": [
+                  {
+                    "rule_set": [
+                      "geosite-wise",
+                      "apple",
+                      "ext-cn-list",
+                      "tencent",
+                      "apple-cn"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "logical",
+            "mode": "and",
+            "rules": [
+              {
+                "clash_mode": "Global",
+                "invert": true
+              },
+              {
+                "rule_set": "custom-direct-domains"
+              }
+            ]
+          },
+          {
+            "type": "logical",
+            "mode": "and",
+            "rules": [
+              {
+                "clash_mode": "GFWList"
+              },
+              {
+                "rule_set": [
+                  "gfwlist",
+                  "gfwlist-custom-domains"
+                ],
+                "invert": true
+              }
+            ]
+          },
+          {
+            "type": "logical",
+            "mode": "and",
+            "rules": [
+              {
+                "clash_mode": "Non-CN"
+              },
+              // 这里的规则也是所有规则集只要选择了只有域名的情况下都要添加，这里可以删除直连路由下的规则集，因为前面已经判了直连的条件，满足直连的不会在进到这里的判断，这里是防止非直连的规则集进行本地查询。
+              {
+                "rule_set": [
+                  "gfwlist-custom-domains",
+                  "geosite-wise",
+                  "apple",
+                  "ext-cn-list",
+                  "tencent",
+                  "apple-cn",
+                  "ai",
+                  "telegram"
+                ],
+                "invert": true
+              },
+              {
+                "type": "logical",
+                "mode": "or",
+                "rules": [
+                  {
+                    "rule_set": "geosite-geolocation-cn"
+                  },
+                  {
+                    "domain_suffix": [
+                      "steamcontent.com"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "action": "route",
+        "server": "local"
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "clash_mode": "Non-CN"
+          },
+          {
+            "query_type": [
+              "A",
+              "AAAA"
+            ]
+          }
+        ],
+        "action": "evaluate",
+        "server": "local",
+        "tag": "local-answer",
+        "timeout": "500ms"
+      },
+      {
+        "match_response": "local-answer",
+        "ip_is_private": true,
+        "action": "respond",
+        "race": true
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "query_type": "AAAA"
+          },
+          {
+            "default_interface_address": [
+              "2000::/3"
+            ],
+            "invert": true
+          },
+          {
+            "match_response": "local-answer",
+            "response_rcode": "NOERROR",
+            "rule_set": "geoip-cn"
+          }
+        ],
+        "action": "predefined",
+        "rcode": "NOERROR",
+        "race": true
+      },
+      {
+        "match_response": "local-answer",
+        "response_rcode": "NOERROR",
+        "rule_set": "geoip-cn",
+        "action": "respond",
+        "race": true
+      },
+      {
+        "query_type": [
+          "AAAA",
+          "HTTPS",
+          "SVCB"
+        ],
+        "action": "predefined",
+        "rcode": "NOERROR"
+      },
+      {
+        "action": "evaluate",
+        "server": "remote",
+        "tag": "remote-answer",
+        "speculative": true
+      },
+      {
+        "match_response": "remote-answer",
+        "action": "respond"
+      },
+      {
+        "action": "predefined",
+        "rcode": "SERVFAIL"
+      }
+    ],
+    "final": "remote",
+    "reverse_mapping": true
+  },
+  "route": {
+    "rules": [
+    	// 本地不存在ipv6公网地址的时候，拒绝直连路由下的规则集，代理规则集通过代理服务器尝试连接。 这里只对IP进行判断，实际是判断IPV6的ip。对试图进行ipv6连接的请求进行分析。
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "network": [
+              "tcp",
+              "udp"
+            ],
+            "ip_version": 6,
+            "ip_cidr": [
+              "2000::/3"
+            ]
+          },
+          {
+            "rule_set": "geoip-cn"
+          },
+          {
+            "default_interface_address": [
+              "2000::/3"
+            ],
+            "invert": true
+          },
+          {
+            "port": 53,
+            "invert": true
+          },
+          {
+            "type": "logical",
+            "mode": "or",
+            "rules": [
+            	// 这里是选择含IP的情况下规则集必须添加，并且不分是否是直连路由，下面直连路由的规则集这里可以去除
+              {
+                "rule_set": [
+                	"tencent",
+                  "forum",
+                  "netflix"
+                ],
+                "invert": true
+              },
+              {
+                "rule_set": "custom-direct-ips"
+              },
+              {
+                "type": "logical",
+                "mode": "or",
+                "rules": [
+                	// 这里的规则只有在选择里直连路由之后，选择包含IP的规则集情况下才会添加。
+                  {
+                    "type": "logical",
+                    "mode": "or",
+                    "rules": [
+                      {
+                        "rule_set": "tencent"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "logical",
+            "mode": "or",
+            "rules": [
+              {
+                "clash_mode": "Non-CN"
+              },
+              {
+                "type": "logical",
+                "mode": "and",
+                "rules": [
+                  {
+                    "clash_mode": "GFWList"
+                  },
+                  {
+                    "rule_set": [
+                      "gfwlist",
+                      "gfwlist-custom-domains",
+                      "telegram-ip",
+                      "gfwlist-custom-ips"
+                    ],
+                    "invert": true
+                  }
+                ]
+              },
+              // 这里是添加直连分流情况下，选择含ip的情况下需要在这里把规则集添加进去
+              {
+                "type": "logical",
+                "mode": "and",
+                "rules": [
+                  {
+                    "clash_mode": "Direct",
+                    "invert": true
+                  },
+                  {
+                    "type": "logical",
+                    "mode": "or",
+                    "rules": [
+                      {
+                        "type": "logical",
+                        "mode": "or",
+                        "rules": [
+                          {
+                            "rule_set": "tencent"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "action": "reject",
+        "method": "default",
+        "no_drop": true
+      },
+      {
+        "action": "sniff"
+      },
+      {
+        "type": "logical",
+        "mode": "or",
+        "rules": [
+          {
+            "protocol": "dns"
+          },
+          {
+            "port": 53
+          }
+        ],
+        "action": "hijack-dns"
+      },
+      {
+        "network": "udp",
+        "port": 443,
+        "domain": [
+          "gateway.icloud.com"
+        ],
+        "action": "reject",
+        "method": "default",
+        "no_drop": true
+      },
+      {
+        "domain": [
+          "localhost"
+        ],
+        "domain_suffix": [
+          ".local",
+          ".lan",
+          ".localdomain",
+          ".home.arpa",
+          ".internal",
+          ".intranet"
+        ],
+        "action": "route",
+        "outbound": "direct"
+      },
+      {
+        "ip_is_private": true,
+        "action": "route",
+        "outbound": "direct"
+      },
+      {
+        "clash_mode": "Direct",
+        "action": "route",
+        "outbound": "direct"
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "clash_mode": "Global",
+            "invert": true
+          },
+          {
+            "rule_set": [
+              "custom-direct-domains",
+              "custom-direct-ips"
+            ]
+          }
+        ],
+        "action": "route",
+        "outbound": "direct"
+      },
+      {
+        "rule_set": [
+          "geosite-wise",
+          "apple",
+          "ext-cn-list",
+          "tencent",
+          "apple-cn"
+        ],
+        "action": "route",
+        "outbound": "direct"
+      },
+      {
+        "rule_set": "ai",
+        "action": "route",
+        "outbound": "AI"
+      },
+      {
+        "rule_set": "telegram",
+        "action": "route",
+        "outbound": "Telegram"
+      },
+      {
+        "rule_set": "forum",
+        "action": "route",
+        "outbound": "Google"
+      },
+      {
+        "rule_set": "netflix",
+        "action": "route",
+        "outbound": "Google"
+      },
+      {
+        "rule_set": [
+          "gfwlist-custom-domains",
+          "gfwlist-custom-ips"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "clash_mode": "GFWList"
+          },
+          {
+            "rule_set": [
+              "gfwlist",
+              "gfwlist-custom-domains",
+              "telegram-ip",
+              "gfwlist-custom-ips"
+            ],
+            "invert": true
+          }
+        ],
+        "action": "route",
+        "outbound": "direct"
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "clash_mode": "Non-CN"
+          },
+          {
+            "type": "logical",
+            "mode": "or",
+            "rules": [
+              {
+                "rule_set": "geosite-geolocation-cn"
+              },
+              {
+                "domain_suffix": [
+                  "steamcontent.com"
+                ]
+              },
+              {
+                "ip_is_private": true
+              },
+              {
+                "rule_set": "geoip-cn"
+              }
+            ]
+          }
+        ],
+        "action": "route",
+        "outbound": "direct"
+      },
+      {
+        "clash_mode": "Global",
+        "action": "route",
+        "outbound": "proxy"
+      }
+    ]
+  }
+}
