@@ -886,6 +886,14 @@
         "no_drop": true
       },
       {
+        "network": "icmp",
+        "action": "resolve"
+      },
+      {
+        "network": "icmp",
+        "outbound": "direct"
+      },
+      {
         "clash_mode": "Direct",
         "action": "route",
         "outbound": "direct"
