@@ -963,10 +963,6 @@
           "custom-direct-domains",
           "custom-direct-ips",
           "geosite-wise",
-          "apns",
-          "apple",
-          "apple-cn",
-          "apple-proxy",
           "tencent"
         ],
         "action": "route",
