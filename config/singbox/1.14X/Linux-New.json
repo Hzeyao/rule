@@ -7,6 +7,15 @@
   "dns": {
     "servers": [
       {
+        "type": "local",
+        "tag": "lan",
+        "neighbor_domain": [
+          ".",
+          ".lan",
+          ".home.arpa"
+        ]
+      },
+      {
         "tag": "local",
         "type": "udp",
         "server": "223.5.5.5",
@@ -26,9 +35,9 @@
     ],
     "rules": [
       {
-        "preferred_by": "local",
+        "preferred_by": "lan",
         "action": "route",
-        "server": "local"
+        "server": "lan"
       },
       {
         "type": "logical",
@@ -52,7 +61,7 @@
           }
         ],
         "action": "route",
-        "server": "local"
+        "server": "lan"
       },
       {
         "domain": [
