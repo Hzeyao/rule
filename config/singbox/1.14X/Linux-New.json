@@ -7,8 +7,9 @@
   "dns": {
     "servers": [
       {
-        "type": "local",
-        "tag": "local"
+        "tag": "local",
+        "type": "https",
+        "server": "223.5.5.5"
       },
       {
         "type": "tls",
