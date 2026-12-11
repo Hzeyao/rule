@@ -105,8 +105,7 @@
                           "ext-cn-domain",
                           "geosite-wise",
                           "apple",
-                          "apple-cn",
-                          "tencent"
+                          "apple-cn"
                         ]
                       }
                     ]
@@ -179,8 +178,7 @@
                       "ext-cn-domain",
                       "geosite-wise",
                       "apple",
-                      "apple-cn",
-                      "tencent"
+                      "apple-cn"
                     ]
                   }
                 ]
@@ -259,8 +257,7 @@
                           "ext-cn-domain",
                           "geosite-wise",
                           "apple",
-                          "apple-cn",
-                          "tencent"
+                          "apple-cn"
                         ]
                       }
                     ]
@@ -309,7 +306,6 @@
                       "geosite-wise",
                       "apple",
                       "apple-cn",
-                      "tencent",
                       "speedtest",
                       "bahamut",
                       "crypto",
@@ -384,8 +380,7 @@
                       "ext-cn-domain",
                       "geosite-wise",
                       "apple",
-                      "apple-cn",
-                      "tencent"
+                      "apple-cn"
                     ]
                   }
                 ]
@@ -926,8 +921,7 @@
           "custom-direct-ips",
           "geosite-wise",
           "apple",
-          "apple-cn",
-          "tencent"
+          "apple-cn"
         ],
         "action": "route",
         "outbound": "direct"
@@ -1154,8 +1148,7 @@
           "viu",
           "twitch",
           "jetbrains",
-          "jetbrains-ai",
-          "tencent"
+          "jetbrains-ai"
         ],
         "type": "remote",
         "format": "binary",
