@@ -104,8 +104,6 @@
                         "rule_set": [
                           "ext-cn-domain",
                           "geosite-wise",
-                          "apns",
-                          "apple-proxy",
                           "apple",
                           "apple-cn",
                           "tencent"
@@ -180,8 +178,6 @@
                     "rule_set": [
                       "ext-cn-domain",
                       "geosite-wise",
-                      "apns",
-                      "apple-proxy",
                       "apple",
                       "apple-cn",
                       "tencent"
@@ -262,8 +258,6 @@
                         "rule_set": [
                           "ext-cn-domain",
                           "geosite-wise",
-                          "apns",
-                          "apple-proxy",
                           "apple",
                           "apple-cn",
                           "tencent"
@@ -313,8 +307,6 @@
                       "gfwlist-custom-domains",
                       "ext-cn-domain",
                       "geosite-wise",
-                      "apns",
-                      "apple-proxy",
                       "apple",
                       "apple-cn",
                       "tencent",
@@ -391,8 +383,6 @@
                     "rule_set": [
                       "ext-cn-domain",
                       "geosite-wise",
-                      "apns",
-                      "apple-proxy",
                       "apple",
                       "apple-cn",
                       "tencent"
@@ -937,10 +927,8 @@
           "custom-direct-domains",
           "custom-direct-ips",
           "geosite-wise",
-          "apns",
           "apple",
           "apple-cn",
-          "apple-proxy",
           "tencent"
         ],
         "action": "route",
@@ -1137,8 +1125,6 @@
           "socialmedia",
           "ecommerce",
           "forum",
-          "apns",
-          "apple-proxy",
           "apple",
           "apple-cn",
           "onedrive",
