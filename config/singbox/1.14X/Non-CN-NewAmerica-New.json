@@ -731,7 +731,6 @@
                     "rules": [
                       {
                         "rule_set": [
-                          "apns",
                           "apple"
                         ]
                       }
@@ -783,7 +782,6 @@
                         "rules": [
                           {
                             "rule_set": [
-                              "apns",
                               "apple"
                             ]
                           }
