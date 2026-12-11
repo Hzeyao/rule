@@ -1148,9 +1148,7 @@
         "rules": [
           {
             "domain_suffix": [
-              "himantou.com",
-              "gstatic.com",
-              "googleapis.com"
+              "himantou.com"
             ]
           }
         ]
