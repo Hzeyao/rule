@@ -110,8 +110,6 @@
                         "rule_set": [
                           "ext-cn-domain",
                           "geosite-wise",
-                          "apns",
-                          "apple-proxy",
                           "apple",
                           "apple-cn",
                           "tencent"
@@ -186,8 +184,6 @@
                     "rule_set": [
                       "ext-cn-domain",
                       "geosite-wise",
-                      "apns",
-                      "apple-proxy",
                       "apple",
                       "apple-cn",
                       "tencent"
@@ -268,8 +264,6 @@
                         "rule_set": [
                           "ext-cn-domain",
                           "geosite-wise",
-                          "apns",
-                          "apple-proxy",
                           "apple",
                           "apple-cn",
                           "tencent"
@@ -319,8 +313,6 @@
                       "gfwlist-custom-domains",
                       "ext-cn-domain",
                       "geosite-wise",
-                      "apns",
-                      "apple-proxy",
                       "apple",
                       "apple-cn",
                       "tencent",
@@ -397,8 +389,6 @@
                     "rule_set": [
                       "ext-cn-domain",
                       "geosite-wise",
-                      "apns",
-                      "apple-proxy",
                       "apple",
                       "apple-cn",
                       "tencent"
@@ -809,7 +799,6 @@
                     "rules": [
                       {
                         "rule_set": [
-                          "apns",
                           "apple"
                         ]
                       }
@@ -861,7 +850,6 @@
                         "rules": [
                           {
                             "rule_set": [
-                              "apns",
                               "apple"
                             ]
                           }
@@ -1159,8 +1147,6 @@
           "socialmedia",
           "ecommerce",
           "forum",
-          "apns",
-          "apple-proxy",
           "apple",
           "apple-cn",
           "onedrive",
