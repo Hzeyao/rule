@@ -955,40 +955,6 @@
         "outbound": "direct"
       },
       {
-        "type": "logical",
-        "mode": "and",
-        "rules": [
-          {
-            "clash_mode": "Non-CN"
-          },
-          {
-            "type": "logical",
-            "mode": "or",
-            "rules": [
-              {
-                "rule_set": [
-                  "geosite-geolocation-cn",
-                  "ext-cn-domain"
-                ]
-              },
-              {
-                "domain_suffix": [
-                  "steamcontent.com"
-                ]
-              },
-              {
-                "ip_is_private": true
-              },
-              {
-                "rule_set": "geoip-cn"
-              }
-            ]
-          }
-        ],
-        "action": "route",
-        "outbound": "direct"
-      },
-      {
         "protocol": "bittorrent",
         "action": "route",
         "outbound": "Download"
@@ -1106,6 +1072,10 @@
         "outbound": "Fallback"
       },
       {
+      	"inbound": "mixed-in", 
+      	"action": "resolve"
+      },
+      {
         "type": "logical",
         "mode": "and",
         "rules": [
@@ -1119,6 +1089,40 @@
               "gfwlist-custom-ips"
             ],
             "invert": true
+          }
+        ],
+        "action": "route",
+        "outbound": "direct"
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "clash_mode": "Non-CN"
+          },
+          {
+            "type": "logical",
+            "mode": "or",
+            "rules": [
+              {
+                "rule_set": [
+                  "geosite-geolocation-cn",
+                  "ext-cn-domain"
+                ]
+              },
+              {
+                "domain_suffix": [
+                  "steamcontent.com"
+                ]
+              },
+              {
+                "ip_is_private": true
+              },
+              {
+                "rule_set": "geoip-cn"
+              }
+            ]
           }
         ],
         "action": "route",
