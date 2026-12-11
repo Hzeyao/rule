@@ -16,10 +16,14 @@
         ]
       },
       {
+        "type": "tls",
         "tag": "local",
-        "type": "udp",
         "server": "223.5.5.5",
-        "server_port": 53
+        "server_port": 853,
+        "tls": {
+          "enabled": true,
+          "server_name": "dns.alidns.com"
+        }
       },
       {
         "type": "tls",
