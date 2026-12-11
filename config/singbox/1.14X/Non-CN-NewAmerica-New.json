@@ -103,8 +103,6 @@
                       {
                         "rule_set": [
                           "ext-cn-domain",
-                          "apns",
-                          "apple-proxy",
                           "apple",
                           "apple-cn",
                           "tencent"
@@ -171,8 +169,6 @@
                   {
                     "rule_set": [
                       "ext-cn-domain",
-                      "apns",
-                      "apple-proxy",
                       "apple",
                       "apple-cn",
                       "tencent"
@@ -245,8 +241,6 @@
                       {
                         "rule_set": [
                           "ext-cn-domain",
-                          "apns",
-                          "apple-proxy",
                           "apple",
                           "apple-cn",
                           "tencent"
@@ -295,8 +289,6 @@
                     "rule_set": [
                       "gfwlist-custom-domains",
                       "ext-cn-domain",
-                      "apns",
-                      "apple-proxy",
                       "apple",
                       "apple-cn",
                       "tencent",
@@ -365,8 +357,6 @@
                   {
                     "rule_set": [
                       "ext-cn-domain",
-                      "apns",
-                      "apple-proxy",
                       "apple",
                       "apple-cn",
                       "tencent"
@@ -902,10 +892,8 @@
         "rule_set": [
           "custom-direct-domains",
           "custom-direct-ips",
-          "apns",
           "apple",
           "apple-cn",
-          "apple-proxy",
           "tencent"
         ],
         "action": "route",
@@ -1069,8 +1057,6 @@
           "socialmedia",
           "ecommerce",
           "forum",
-          "apns",
-          "apple-proxy",
           "apple",
           "apple-cn",
           "onedrive",
