@@ -104,8 +104,7 @@
                         "rule_set": [
                           "ext-cn-domain",
                           "apple",
-                          "apple-cn",
-                          "tencent"
+                          "apple-cn"
                         ]
                       }
                     ]
@@ -170,8 +169,7 @@
                     "rule_set": [
                       "ext-cn-domain",
                       "apple",
-                      "apple-cn",
-                      "tencent"
+                      "apple-cn"
                     ]
                   }
                 ]
@@ -242,8 +240,7 @@
                         "rule_set": [
                           "ext-cn-domain",
                           "apple",
-                          "apple-cn",
-                          "tencent"
+                          "apple-cn"
                         ]
                       }
                     ]
@@ -291,7 +288,6 @@
                       "ext-cn-domain",
                       "apple",
                       "apple-cn",
-                      "tencent",
                       "bahamut",
                       "crypto",
                       "youtube",
@@ -358,8 +354,7 @@
                     "rule_set": [
                       "ext-cn-domain",
                       "apple",
-                      "apple-cn",
-                      "tencent"
+                      "apple-cn"
                     ]
                   }
                 ]
@@ -891,8 +886,7 @@
           "custom-direct-domains",
           "custom-direct-ips",
           "apple",
-          "apple-cn",
-          "tencent"
+          "apple-cn"
         ],
         "action": "route",
         "outbound": "direct"
@@ -1081,8 +1075,7 @@
           "telegram",
           "twitch",
           "jetbrains",
-          "jetbrains-ai",
-          "tencent"
+          "jetbrains-ai"
         ],
         "type": "remote",
         "format": "binary",
