@@ -884,9 +884,7 @@
       {
         "rule_set": [
           "custom-direct-domains",
-          "custom-direct-ips",
-          "apple",
-          "apple-cn"
+          "custom-direct-ips"
         ],
         "action": "route",
         "outbound": "direct"
