@@ -927,20 +927,6 @@
         "no_drop": true
       },
       {
-        "type": "logical",
-        "mode": "or",
-        "rules": [
-          {
-            "port": 853
-          },
-          {
-            "protocol": "quic"
-          }
-        ],
-        "action": "reject",
-        "no_drop": true
-      },
-      {
         "clash_mode": "Direct",
         "action": "route",
         "outbound": "direct"
