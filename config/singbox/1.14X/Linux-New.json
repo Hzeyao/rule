@@ -1276,12 +1276,7 @@
             "domain_suffix": [
               ".cn",
               "localhost.weixin.qq.com",
-              "tello.com",
-              "exception.site",
-              "quanxiaoha.com",
-              "rouzao.com",
-              "sd2000.com",
-              "rumt-zh.com"
+              "tello.com"
             ]
           }
         ]
