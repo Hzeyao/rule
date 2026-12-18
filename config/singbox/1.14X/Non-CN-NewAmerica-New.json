@@ -1127,7 +1127,17 @@
         "rules": [
           {
             "domain_suffix": [
-              "himantou.com"
+              "himantou.com",
+              "download.microsoft.com",
+              "download.prss.microsoft.com",
+              "downloads.prss.microsoft.com",
+              "windowsupdate.com",
+              "delivery.mp.microsoft.com",
+              "update.microsoft.com",
+              "do.dsp.mp.microsoft.com",
+              "officecdn.microsoft.com",
+              "officecdn.microsoft.com.edgesuite.net",
+              "officecdn-microsoft-com.akamaized.net"
             ]
           }
         ]
