@@ -1297,7 +1297,7 @@
   "experimental": {
     "cache_file": {
       "enabled": true,
-      "path": "/etc/sing-box/cache.db",
+      "path": "/tmp/sing-box/cache.db",
       "store_dns": true
     },
     "clash_api": {
