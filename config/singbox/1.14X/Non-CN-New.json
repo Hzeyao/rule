@@ -65,7 +65,10 @@
         "server": "local"
       },
       {
-        "rule_set": "geosite-dnsblock",
+        "rule_set": [
+          "geosite-dnsblock",
+          "httpdns"
+        ],
         "action": "predefined",
         "rcode": "NXDOMAIN"
       },
@@ -1130,7 +1133,8 @@
           "apple",
           "apple-cn",
           "onedrive",
-          "gits"
+          "gits",
+          "httpdns"
         ],
         "type": "remote",
         "format": "binary",
