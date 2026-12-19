@@ -106,7 +106,6 @@
                       {
                         "rule_set": [
                           "ext-cn-domain",
-                          "logitech",
                           "geosite-wise",
                           "apple",
                           "apple-cn"
@@ -180,7 +179,6 @@
                   {
                     "rule_set": [
                       "ext-cn-domain",
-                      "logitech",
                       "geosite-wise",
                       "apple",
                       "apple-cn"
@@ -260,7 +258,6 @@
                       {
                         "rule_set": [
                           "ext-cn-domain",
-                          "logitech",
                           "geosite-wise",
                           "apple",
                           "apple-cn"
@@ -309,7 +306,6 @@
                     "rule_set": [
                       "gfwlist-custom-domains",
                       "ext-cn-domain",
-                      "logitech",
                       "geosite-wise",
                       "apple",
                       "apple-cn",
@@ -385,7 +381,6 @@
                   {
                     "rule_set": [
                       "ext-cn-domain",
-                      "logitech",
                       "geosite-wise",
                       "apple",
                       "apple-cn"
@@ -1054,7 +1049,6 @@
       },
       {
         "rule_set": [
-          "logitech",
           "geosite-wise",
           "apple",
           "apple-cn"
@@ -1168,8 +1162,7 @@
           "viu",
           "twitch",
           "jetbrains",
-          "jetbrains-ai",
-          "logitech"
+          "jetbrains-ai"
         ],
         "type": "remote",
         "format": "binary",
