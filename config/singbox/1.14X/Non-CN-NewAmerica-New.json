@@ -1153,7 +1153,6 @@
         "rules": [
           {
             "domain_suffix": [
-              ".cn",
               "localhost.weixin.qq.com",
               "download.microsoft.com",
               "download.prss.microsoft.com",
