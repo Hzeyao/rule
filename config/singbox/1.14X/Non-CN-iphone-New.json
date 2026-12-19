@@ -65,6 +65,11 @@
         "server": "local"
       },
       {
+        "rule_set": "httpdns",
+        "action": "predefined",
+        "rcode": "NXDOMAIN"
+      },
+      {
         "type": "logical",
         "mode": "and",
         "rules": [
@@ -1112,7 +1117,8 @@
           "apple",
           "apple-cn",
           "onedrive",
-          "gits"
+          "gits",
+          "httpdns"
         ],
         "type": "remote",
         "format": "binary",
