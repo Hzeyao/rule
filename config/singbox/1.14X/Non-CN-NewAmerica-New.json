@@ -106,7 +106,6 @@
                       {
                         "rule_set": [
                           "ext-cn-domain",
-                          "logitech",
                           "apple",
                           "apple-cn"
                         ]
@@ -172,7 +171,6 @@
                   {
                     "rule_set": [
                       "ext-cn-domain",
-                      "logitech",
                       "apple",
                       "apple-cn"
                     ]
@@ -244,7 +242,6 @@
                       {
                         "rule_set": [
                           "ext-cn-domain",
-                          "logitech",
                           "apple",
                           "apple-cn"
                         ]
@@ -292,7 +289,6 @@
                     "rule_set": [
                       "gfwlist-custom-domains",
                       "ext-cn-domain",
-                      "logitech",
                       "apple",
                       "apple-cn",
                       "bahamut",
@@ -360,7 +356,6 @@
                   {
                     "rule_set": [
                       "ext-cn-domain",
-                      "logitech",
                       "apple",
                       "apple-cn"
                     ]
@@ -892,8 +887,7 @@
       {
         "rule_set": [
           "custom-direct-domains",
-          "custom-direct-ips",
-          "logitech"
+          "custom-direct-ips"
         ],
         "action": "route",
         "outbound": "direct"
@@ -1087,8 +1081,7 @@
           "telegram",
           "twitch",
           "jetbrains",
-          "jetbrains-ai",
-          "logitech"
+          "jetbrains-ai"
         ],
         "type": "remote",
         "format": "binary",
