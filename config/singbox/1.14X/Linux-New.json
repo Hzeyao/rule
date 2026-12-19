@@ -894,6 +894,23 @@
         "mode": "or",
         "rules": [
           {
+            "port": 853
+          },
+          {
+            "protocol": [
+              "stun",
+              "quic"
+            ]
+          }
+        ],
+        "action": "reject",
+        "no_drop": true
+      },
+      {
+        "type": "logical",
+        "mode": "or",
+        "rules": [
+          {
             "domain": [
               "localhost"
             ],
