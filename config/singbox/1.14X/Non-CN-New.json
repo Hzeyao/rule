@@ -899,7 +899,10 @@
             "port": 853
           },
           {
-            "protocol": "quic"
+            "protocol": [
+              "stun",
+              "quic"
+            ]
           }
         ],
         "action": "reject",
