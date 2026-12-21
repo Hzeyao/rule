@@ -1264,6 +1264,7 @@
         "rules": [
           {
             "domain_suffix": [
+              ".cn",
               "localhost.weixin.qq.com",
               "tello.com",
               "download.microsoft.com",
