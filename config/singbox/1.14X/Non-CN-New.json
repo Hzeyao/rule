@@ -65,14 +65,6 @@
         "server": "local"
       },
       {
-        "rule_set": [
-          "geosite-dnsblock",
-          "httpdns"
-        ],
-        "action": "predefined",
-        "rcode": "NXDOMAIN"
-      },
-      {
         "type": "logical",
         "mode": "and",
         "rules": [
@@ -1129,8 +1121,7 @@
           "apple",
           "apple-cn",
           "onedrive",
-          "gits",
-          "httpdns"
+          "gits"
         ],
         "type": "remote",
         "format": "binary",
@@ -1194,13 +1185,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geoip/telegram.srs",
-        "update_interval": "1d"
-      },
-      {
-        "tag": "geosite-dnsblock",
-        "type": "remote",
-        "format": "binary",
-        "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/tmby/sing-box-dns-filter/refs/heads/main/geosite-dnsblock.srs",
         "update_interval": "1d"
       },
       {
