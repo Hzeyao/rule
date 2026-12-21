@@ -65,6 +65,11 @@
         "server": "local"
       },
       {
+        "rule_set": "httpdns",
+        "action": "predefined",
+        "rcode": "NXDOMAIN"
+      },
+      {
         "type": "logical",
         "mode": "and",
         "rules": [
@@ -878,6 +883,12 @@
         "outbound": "direct"
       },
       {
+        "rule_set": "adrules",
+        "action": "reject",
+        "method": "default",
+        "no_drop": true
+      },
+      {
         "type": "logical",
         "mode": "or",
         "rules": [
@@ -1103,6 +1114,7 @@
       {
         "tag": [
           "private",
+          "adrules",
           "ai",
           "speedtest",
           "bahamut",
@@ -1121,7 +1133,8 @@
           "apple",
           "apple-cn",
           "onedrive",
-          "gits"
+          "gits",
+          "httpdns"
         ],
         "type": "remote",
         "format": "binary",
