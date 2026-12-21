@@ -886,12 +886,6 @@
         "outbound": "direct"
       },
       {
-        "rule_set": "adrules",
-        "action": "reject",
-        "method": "default",
-        "no_drop": true
-      },
-      {
         "type": "logical",
         "mode": "or",
         "rules": [
@@ -1117,7 +1111,6 @@
       {
         "tag": [
           "private",
-          "adrules",
           "ai",
           "speedtest",
           "bahamut",
