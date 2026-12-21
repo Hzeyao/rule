@@ -229,7 +229,11 @@
         "mode": "and",
         "rules": [
           {
-            "query_type": "AAAA"
+            "query_type": [
+              "AAAA",
+              "HTTPS",
+              "SVCB"
+            ]
           },
           {
             "default_interface_address": [
