@@ -265,32 +265,7 @@
                 ]
               },
               {
-                "type": "logical",
-                "mode": "and",
-                "rules": [
-                  {
-                    "clash_mode": "Global",
-                    "invert": true
-                  },
-                  {
-                    "rule_set": "custom-direct-domains"
-                  }
-                ]
-              },
-              {
-                "type": "logical",
-                "mode": "and",
-                "rules": [
-                  {
-                    "clash_mode": "GFWList"
-                  },
-                  {
-                    "rule_set": [
-                      "gfwlist-custom-domains"
-                    ],
-                    "invert": true
-                  }
-                ]
+                "rule_set": "custom-direct-domains"
               },
               {
                 "type": "logical",
@@ -388,32 +363,7 @@
             ]
           },
           {
-            "type": "logical",
-            "mode": "and",
-            "rules": [
-              {
-                "clash_mode": "Global",
-                "invert": true
-              },
-              {
-                "rule_set": "custom-direct-domains"
-              }
-            ]
-          },
-          {
-            "type": "logical",
-            "mode": "and",
-            "rules": [
-              {
-                "clash_mode": "GFWList"
-              },
-              {
-                "rule_set": [
-                  "gfwlist-custom-domains"
-                ],
-                "invert": true
-              }
-            ]
+            "rule_set": "custom-direct-domains"
           },
           {
             "type": "logical",
@@ -781,23 +731,6 @@
                 "mode": "and",
                 "rules": [
                   {
-                    "clash_mode": "GFWList"
-                  },
-                  {
-                    "rule_set": [
-                      "gfwlist-custom-domains",
-                      "telegram-ip",
-                      "gfwlist-custom-ips"
-                    ],
-                    "invert": true
-                  }
-                ]
-              },
-              {
-                "type": "logical",
-                "mode": "and",
-                "rules": [
-                  {
                     "clash_mode": "Direct",
                     "invert": true
                   },
@@ -1046,25 +979,6 @@
           "geosite-wise",
           "apple",
           "apple-cn"
-        ],
-        "action": "route",
-        "outbound": "direct"
-      },
-      {
-        "type": "logical",
-        "mode": "and",
-        "rules": [
-          {
-            "clash_mode": "GFWList"
-          },
-          {
-            "rule_set": [
-              "gfwlist-custom-domains",
-              "telegram-ip",
-              "gfwlist-custom-ips"
-            ],
-            "invert": true
-          }
         ],
         "action": "route",
         "outbound": "direct"
