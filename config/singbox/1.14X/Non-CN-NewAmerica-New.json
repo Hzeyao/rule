@@ -429,6 +429,7 @@
         "action": "evaluate",
         "server": "remote",
         "tag": "local-answer",
+        "disable_optimistic_cache": true,
         "client_subnet": "223.5.5.0/24",
         "timeout": "1s"
       },
@@ -481,7 +482,8 @@
       {
         "action": "route",
         "server": "remote",
-        "speculative": true
+        "speculative": true,
+        "remove_client_subnet": true
       }
     ],
     "final": "remote",
