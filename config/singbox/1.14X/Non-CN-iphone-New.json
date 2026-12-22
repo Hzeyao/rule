@@ -65,7 +65,21 @@
         "server": "local"
       },
       {
-        "rule_set": "httpdns",
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "rule_set": "httpdns"
+          },
+          {
+            "domain": [
+              "aedns.weixin.qq.com",
+              "dns.weixin.qq.com",
+              "dns.weixin.qq.com.cn"
+            ],
+            "invert": true
+          }
+        ],
         "action": "predefined",
         "rcode": "NXDOMAIN"
       },
@@ -507,7 +521,7 @@
     "cache_capacity": 1024,
     "optimistic": {
       "enabled": true,
-      "timeout": "1h"
+      "timeout": "5m"
     },
     "reverse_mapping": true
   },
