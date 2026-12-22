@@ -664,17 +664,43 @@
         "mode": "and", 
         "rules": [
           {
-            "port": [53, 853],
+            "network": [
+              "tcp",
+              "udp"
+            ],
+            "ip_version": 6,
+            "ip_cidr": [
+              "2000::/3"
+            ]
+          },
+          {
+            "port": [
+              53,
+              853
+            ],
             "invert": true
           },
           {
-            "clash_mode": "Global",
+            "default_interface_address": [
+              "2000::/3"
+            ],
             "invert": true
           },
           {
             "type": "logical",
             "mode": "or",
             "rules": [
+              {
+                "rule_set": [
+                  "geosite-geolocation-cn",
+                  "ext-cn-domain"
+                ]
+              },
+              {
+                "domain_suffix": [
+                  "steamcontent.com"
+                ]
+              },
               {
                 "ip_is_private": true
               },
