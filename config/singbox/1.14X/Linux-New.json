@@ -115,17 +115,28 @@
                     "mode": "or",
                     "rules": [
                       {
-                        "rule_set": [
-                          "ext-cn-domain",
-                          "geosite-wise",
-                          "apple",
-                          "apple-cn"
+                        "type": "logical",
+                        "mode": "or",
+                        "rules": [
+                          {
+                            "rule_set": [
+                              "ext-cn-domain",
+                              "geosite-wise",
+                              "apple",
+                              "apple-cn"
+                            ]
+                          }
                         ]
                       }
+                    ],
+                    "invert": true
+                  },
+                  {
+                    "domain_suffix": [
+                      ".cn"
                     ]
                   }
-                ],
-                "invert": true
+                ]
               },
               {
                 "rule_set": [
@@ -188,17 +199,28 @@
                 "mode": "or",
                 "rules": [
                   {
-                    "rule_set": [
-                      "ext-cn-domain",
-                      "geosite-wise",
-                      "apple",
-                      "apple-cn"
+                    "type": "logical",
+                    "mode": "or",
+                    "rules": [
+                      {
+                        "rule_set": [
+                          "ext-cn-domain",
+                          "geosite-wise",
+                          "apple",
+                          "apple-cn"
+                        ]
+                      }
                     ]
                   }
+                ],
+                "invert": true
+              },
+              {
+                "domain_suffix": [
+                  ".cn"
                 ]
               }
-            ],
-            "invert": true
+            ]
           },
           {
             "rule_set": [
@@ -336,7 +358,8 @@
                       },
                       {
                         "domain_suffix": [
-                          "steamcontent.com"
+                          "steamcontent.com",
+                          ".cn"
                         ]
                       }
                     ]
@@ -430,7 +453,8 @@
                   },
                   {
                     "domain_suffix": [
-                      "steamcontent.com"
+                      "steamcontent.com",
+                      ".cn"
                     ]
                   }
                 ]
