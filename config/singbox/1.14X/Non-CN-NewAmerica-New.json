@@ -64,25 +64,6 @@
         "mode": "and",
         "rules": [
           {
-            "rule_set": "httpdns"
-          },
-          {
-            "domain": [
-              "aedns.weixin.qq.com",
-              "dns.weixin.qq.com",
-              "dns.weixin.qq.com.cn"
-            ],
-            "invert": true
-          }
-        ],
-        "action": "predefined",
-        "rcode": "NXDOMAIN"
-      },
-      {
-        "type": "logical",
-        "mode": "and",
-        "rules": [
-          {
             "query_type": [
               "AAAA",
               "HTTPS",
@@ -1001,8 +982,7 @@
           "apple",
           "apple-cn",
           "onedrive",
-          "gits",
-          "httpdns"
+          "gits"
         ],
         "type": "remote",
         "format": "binary",
