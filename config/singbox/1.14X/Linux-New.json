@@ -741,7 +741,17 @@
               },
               {
                 "rule_set": "geoip-cn"
+              },
+              {
+                "rule_set": "private"
+              },
+              {
+                "rule_set": [
+                  "custom-direct-domains",
+                  "custom-direct-ips"
+                ]
               }
+
             ]
           }
         ],
