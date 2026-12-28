@@ -97,7 +97,6 @@
                           {
                             "rule_set": [
                               "ext-cn-domain",
-                              "geosite-wise",
                               "apple",
                               "apple-cn"
                             ]
@@ -174,7 +173,6 @@
                       {
                         "rule_set": [
                           "ext-cn-domain",
-                          "geosite-wise",
                           "apple",
                           "apple-cn"
                         ]
