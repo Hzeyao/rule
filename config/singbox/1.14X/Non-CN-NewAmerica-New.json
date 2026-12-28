@@ -828,6 +828,13 @@
         "outbound": "direct"
       },
       {
+        "process_name": [
+          "sing-box.exe"
+        ],
+        "action": "route",
+        "outbound": "direct"
+      }
+      {
         "rule_set": [
           "custom-direct-domains",
           "custom-direct-ips"
