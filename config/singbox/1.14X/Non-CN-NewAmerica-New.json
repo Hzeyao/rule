@@ -833,7 +833,7 @@
         ],
         "action": "route",
         "outbound": "direct"
-      }
+      },
       {
         "rule_set": [
           "custom-direct-domains",
