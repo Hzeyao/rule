@@ -60,13 +60,6 @@
         "server": "local"
       },
       {
-        "process_name": [
-          "sing-box.exe"
-        ],
-        "action": "route",
-        "server": "local"
-      },
-      {
         "type": "logical",
         "mode": "and",
         "rules": [
@@ -831,13 +824,6 @@
       },
       {
         "clash_mode": "Direct",
-        "action": "route",
-        "outbound": "direct"
-      },
-      {
-        "process_name": [
-          "sing-box.exe"
-        ],
         "action": "route",
         "outbound": "direct"
       },
