@@ -60,6 +60,13 @@
         "server": "local"
       },
       {
+        "process_name": [
+          "sing-box.exe"
+        ],
+        "action": "route",
+        "server": "local"
+      },
+      {
         "type": "logical",
         "mode": "and",
         "rules": [
