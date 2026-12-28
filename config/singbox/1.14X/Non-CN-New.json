@@ -922,9 +922,7 @@
       {
         "rule_set": [
           "bahamut",
-          "crypto",
-          "geosite-nodeseek",
-          "geosite-linuxdo"
+          "crypto"
         ],
         "action": "route",
         "outbound": "HK"
@@ -1006,7 +1004,9 @@
       {
         "rule_set": [
           "gfwlist-custom-domains",
-          "gfwlist-custom-ips"
+          "gfwlist-custom-ips",
+          "geosite-nodeseek",
+          "geosite-linuxdo"
         ],
         "action": "route",
         "outbound": "Fallback"
