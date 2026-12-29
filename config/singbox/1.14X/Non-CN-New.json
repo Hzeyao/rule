@@ -1018,6 +1018,7 @@
       {
         "rule_set": [
           "geosite-wise",
+          "private",
           "apple",
           "apple-cn"
         ],
@@ -1188,7 +1189,6 @@
         "rules": [
           {
             "domain_suffix": [
-              "localhost.weixin.qq.com",
               "tello.com",
               "download.microsoft.com",
               "download.prss.microsoft.com",
