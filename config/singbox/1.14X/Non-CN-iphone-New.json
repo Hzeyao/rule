@@ -98,6 +98,7 @@
                             "rule_set": [
                               "ext-cn-domain",
                               "geosite-wise",
+                              "tencent",
                               "apple",
                               "apple-cn"
                             ]
@@ -182,6 +183,7 @@
                         "rule_set": [
                           "ext-cn-domain",
                           "geosite-wise",
+                          "tencent",
                           "apple",
                           "apple-cn"
                         ]
@@ -268,6 +270,7 @@
                         "rule_set": [
                           "ext-cn-domain",
                           "geosite-wise",
+                          "tencent",
                           "apple",
                           "apple-cn"
                         ]
@@ -291,6 +294,7 @@
                       "gfwlist-custom-domains",
                       "ext-cn-domain",
                       "geosite-wise",
+                      "tencent",
                       "apple",
                       "apple-cn",
                       "speedtest",
@@ -367,6 +371,7 @@
                     "rule_set": [
                       "ext-cn-domain",
                       "geosite-wise",
+                      "tencent",
                       "apple",
                       "apple-cn"
                     ]
@@ -726,7 +731,8 @@
                     "rules": [
                       {
                         "rule_set": [
-                          "apple"
+                          "apple",
+                          "tencent"
                         ]
                       }
                     ]
@@ -760,7 +766,8 @@
                         "rules": [
                           {
                             "rule_set": [
-                              "apple"
+                              "apple",
+                              "tencent"
                             ]
                           }
                         ]
@@ -993,6 +1000,7 @@
       {
         "rule_set": [
           "geosite-wise",
+          "tencent",
           "private",
           "apple",
           "apple-cn"
@@ -1085,7 +1093,8 @@
           "viu",
           "twitch",
           "jetbrains",
-          "jetbrains-ai"
+          "jetbrains-ai",
+          "tencent"
         ],
         "type": "remote",
         "format": "binary",
