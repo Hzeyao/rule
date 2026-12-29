@@ -938,6 +938,7 @@
               {
                 "rule_set": [
                   "geosite-geolocation-cn",
+                  "private",
                   "ext-cn-domain"
                 ]
               },
@@ -1068,7 +1069,7 @@
         "rules": [
           {
             "domain_suffix": [
-              "localhost.weixin.qq.com",
+              "tello.com",
               "download.microsoft.com",
               "download.prss.microsoft.com",
               "downloads.prss.microsoft.com",
