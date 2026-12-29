@@ -1,5 +1,5 @@
 {
-  "$schema": "https://ghgc.himantou.com/https://raw.githubusercontent.com/Hzeyao/rule/refs/heads/main/config/singbox/schema.json",
+  "$schema": "https://sing-box.sagernet.org/schema.json",
   "log": {
     "level": "info",
     "timestamp": true
@@ -16,15 +16,10 @@
         ]
       },
       {
-        "type": "tls",
+        "type": "https",
         "tag": "remote",
         "server": "8.8.8.8",
-        "server_port": 853,
-        "tls": {
-          "enabled": true,
-          "server_name": "dns.google"
-        },
-        "detour": "proxy"
+        "detour": "Proxy"
       }
     ],
     "rules": [
@@ -65,14 +60,6 @@
         "server": "local"
       },
       {
-        "rule_set": [
-          "geosite-dnsblock",
-          "adrules"
-        ],
-        "action": "predefined",
-        "rcode": "NXDOMAIN"
-      },
-      {
         "type": "logical",
         "mode": "and",
         "rules": [
@@ -92,20 +79,74 @@
                 "invert": true
               },
               {
-                "rule_set": [
-                  "custom-direct-domains",
-                  "geosite-wise",
-                  "apple",
-                  "apple-cn",
-                  "apple-proxy"
-                ],
+                "rule_set": "custom-direct-domains",
                 "invert": true
               },
               {
+                "type": "logical",
+                "mode": "or",
+                "rules": [
+                  {
+                    "type": "logical",
+                    "mode": "or",
+                    "rules": [
+                      {
+                        "type": "logical",
+                        "mode": "or",
+                        "rules": [
+                          {
+                            "rule_set": [
+                              "ext-cn-domain",
+                              "geosite-wise",
+                              "tencent"
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "invert": true
+                  },
+                  {
+                    "domain_suffix": [
+                      ".cn"
+                    ]
+                  }
+                ]
+              },
+              {
                 "rule_set": [
+                  "gfwlist-custom-domains",
+                  "apple",
+                  "apple-cn",
+                  "speedtest",
+                  "bahamut",
+                  "crypto",
+                  "youtube",
+                  "netflix",
+                  "google",
+                  "googlefcm",
+                  "paypal",
+                  "tiktok",
+                  "microsoft",
                   "microsoft-cn",
+                  "socialmedia",
+                  "ecommerce",
+                  "forum",
+                  "onedrive",
+                  "gits",
+                  "ai",
+                  "pikpak",
+                  "telegram",
+                  "viu",
+                  "ViuTV",
+                  "twitch",
+                  "jetbrains",
+                  "jetbrains-ai",
                   "geosite-jetbrains@cn",
-                  "gfwlist-custom-domains"
+                  "MicrosoftEdge",
+                  "emby",
+                  "geosite-nodeseek",
+                  "geosite-linuxdo"
                 ]
               }
             ]
@@ -123,20 +164,74 @@
             "invert": true
           },
           {
-            "rule_set": [
-              "custom-direct-domains",
-              "geosite-wise",
-              "apple",
-              "apple-cn",
-              "apple-proxy"
-            ],
+            "rule_set": "custom-direct-domains",
             "invert": true
           },
           {
+            "type": "logical",
+            "mode": "or",
+            "rules": [
+              {
+                "type": "logical",
+                "mode": "or",
+                "rules": [
+                  {
+                    "type": "logical",
+                    "mode": "or",
+                    "rules": [
+                      {
+                        "rule_set": [
+                          "ext-cn-domain",
+                          "geosite-wise",
+                          "tencent"
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "invert": true
+              },
+              {
+                "domain_suffix": [
+                  ".cn"
+                ]
+              }
+            ]
+          },
+          {
             "rule_set": [
+              "gfwlist-custom-domains",
+              "apple",
+              "apple-cn",
+              "speedtest",
+              "bahamut",
+              "crypto",
+              "youtube",
+              "netflix",
+              "google",
+              "googlefcm",
+              "paypal",
+              "tiktok",
+              "microsoft",
               "microsoft-cn",
+              "socialmedia",
+              "ecommerce",
+              "forum",
+              "onedrive",
+              "gits",
+              "ai",
+              "pikpak",
+              "telegram",
+              "viu",
+              "ViuTV",
+              "twitch",
+              "jetbrains",
+              "jetbrains-ai",
               "geosite-jetbrains@cn",
-              "gfwlist-custom-domains"
+              "MicrosoftEdge",
+              "emby",
+              "geosite-nodeseek",
+              "geosite-linuxdo"
             ]
           }
         ],
@@ -165,38 +260,25 @@
               },
               {
                 "type": "logical",
-                "mode": "and",
+                "mode": "or",
                 "rules": [
                   {
-                    "clash_mode": "Global",
-                    "invert": true
-                  },
-                  {
-                    "rule_set": [
-                      "custom-direct-domains",
-                      "geosite-wise",
-                      "apple",
-                      "apple-cn",
-                      "apple-proxy"
+                    "type": "logical",
+                    "mode": "or",
+                    "rules": [
+                      {
+                        "rule_set": [
+                          "ext-cn-domain",
+                          "geosite-wise",
+                          "tencent"
+                        ]
+                      }
                     ]
                   }
                 ]
               },
               {
-                "type": "logical",
-                "mode": "and",
-                "rules": [
-                  {
-                    "clash_mode": "GFWList"
-                  },
-                  {
-                    "rule_set": [
-                      "gfw",
-                      "gfwlist-custom-domains"
-                    ],
-                    "invert": true
-                  }
-                ]
+                "rule_set": "custom-direct-domains"
               },
               {
                 "type": "logical",
@@ -206,7 +288,43 @@
                     "clash_mode": "Non-CN"
                   },
                   {
-                    "rule_set": "gfwlist-custom-domains",
+                    "rule_set": [
+                      "gfwlist-custom-domains",
+                      "ext-cn-domain",
+                      "geosite-wise",
+                      "tencent",
+                      "apple",
+                      "apple-cn",
+                      "speedtest",
+                      "bahamut",
+                      "crypto",
+                      "youtube",
+                      "netflix",
+                      "google",
+                      "googlefcm",
+                      "paypal",
+                      "tiktok",
+                      "microsoft",
+                      "microsoft-cn",
+                      "socialmedia",
+                      "ecommerce",
+                      "forum",
+                      "onedrive",
+                      "gits",
+                      "ai",
+                      "pikpak",
+                      "telegram",
+                      "viu",
+                      "ViuTV",
+                      "twitch",
+                      "jetbrains",
+                      "jetbrains-ai",
+                      "geosite-jetbrains@cn",
+                      "MicrosoftEdge",
+                      "emby",
+                      "geosite-nodeseek",
+                      "geosite-linuxdo"
+                    ],
                     "invert": true
                   },
                   {
@@ -214,14 +332,12 @@
                     "mode": "or",
                     "rules": [
                       {
-                        "rule_set": [
-                          "geosite-geolocation-cn",
-                          "ext-cn-domain"
-                        ]
+                        "rule_set": "geosite-geolocation-cn"
                       },
                       {
                         "domain_suffix": [
-                          "steamcontent.com"
+                          "steamcontent.com",
+                          ".cn"
                         ]
                       }
                     ]
@@ -243,38 +359,25 @@
           },
           {
             "type": "logical",
-            "mode": "and",
+            "mode": "or",
             "rules": [
               {
-                "clash_mode": "Global",
-                "invert": true
-              },
-              {
-                "rule_set": [
-                  "custom-direct-domains",
-                  "geosite-wise",
-                  "apple",
-                  "apple-cn",
-                  "apple-proxy"
+                "type": "logical",
+                "mode": "or",
+                "rules": [
+                  {
+                    "rule_set": [
+                      "ext-cn-domain",
+                      "geosite-wise",
+                      "tencent"
+                    ]
+                  }
                 ]
               }
             ]
           },
           {
-            "type": "logical",
-            "mode": "and",
-            "rules": [
-              {
-                "clash_mode": "GFWList"
-              },
-              {
-                "rule_set": [
-                  "gfw",
-                  "gfwlist-custom-domains"
-                ],
-                "invert": true
-              }
-            ]
+            "rule_set": "custom-direct-domains"
           },
           {
             "type": "logical",
@@ -285,9 +388,38 @@
               },
               {
                 "rule_set": [
+                  "gfwlist-custom-domains",
+                  "speedtest",
+                  "apple",
+                  "apple-cn",
+                  "bahamut",
+                  "crypto",
+                  "youtube",
+                  "netflix",
+                  "google",
+                  "googlefcm",
+                  "paypal",
+                  "tiktok",
+                  "microsoft",
                   "microsoft-cn",
+                  "socialmedia",
+                  "ecommerce",
+                  "forum",
+                  "onedrive",
+                  "gits",
+                  "ai",
+                  "pikpak",
+                  "telegram",
+                  "viu",
+                  "ViuTV",
+                  "twitch",
+                  "jetbrains",
+                  "jetbrains-ai",
                   "geosite-jetbrains@cn",
-                  "gfwlist-custom-domains"
+                  "MicrosoftEdge",
+                  "emby",
+                  "geosite-nodeseek",
+                  "geosite-linuxdo"
                 ],
                 "invert": true
               },
@@ -296,14 +428,12 @@
                 "mode": "or",
                 "rules": [
                   {
-                    "rule_set": [
-                      "geosite-geolocation-cn",
-                      "ext-cn-domain"
-                    ]
+                    "rule_set": "geosite-geolocation-cn"
                   },
                   {
                     "domain_suffix": [
-                      "steamcontent.com"
+                      "steamcontent.com",
+                      ".cn"
                     ]
                   }
                 ]
@@ -335,6 +465,7 @@
         "action": "evaluate",
         "server": "remote",
         "tag": "local-answer",
+        "disable_optimistic_cache": true,
         "client_subnet": "223.5.5.0/24",
         "timeout": "1s"
       },
@@ -383,14 +514,19 @@
         ],
         "action": "predefined",
         "rcode": "NOERROR"
+      },
+      {
+        "action": "route",
+        "server": "remote",
+        "speculative": true,
+        "remove_client_subnet": true
       }
     ],
     "final": "remote",
-    "strategy": "ipv4_only",
-    "cache_capacity": 8192,
+    "cache_capacity": 1024,
     "optimistic": {
       "enabled": true,
-      "timeout": "1h"
+      "timeout": "5m"
     },
     "reverse_mapping": true
   },
@@ -405,14 +541,14 @@
       "tag": "tun-in",
       "type": "tun",
       "address": [
-        "172.19.0.1/30",
+        "10.253.253.1/30",
         "fdfe:dcba:9876::1/126"
       ],
       "auto_route": true,
       "strict_route": true,
       "platform": {
         "http_proxy": {
-          "enabled": true,
+          "enabled": false,
           "server": "127.0.0.1",
           "server_port": 2080
         }
@@ -428,11 +564,11 @@
   "outbounds": [
     {
       "type": "selector",
-      "tag": "proxy",
-      "interrupt_exist_connections": true,
+      "tag": "Proxy",
       "outbounds": [
         "Auto"
-      ]
+      ],
+      "default": "Auto"
     },
     {
       "type": "urltest",
@@ -444,105 +580,88 @@
       "idle_timeout": "30m"
     },
     {
+      "type": "selector",
       "tag": "Google",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
+      "type": "selector",
       "tag": "Youtube",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
+      "type": "selector",
       "tag": "AI",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
+      "type": "selector",
       "tag": "Telegram",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
+      "type": "selector",
       "tag": "Pikpak",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
+      "type": "selector",
       "tag": "Twitch",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
+      "type": "selector",
       "tag": "Netflix",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
+      "type": "selector",
       "tag": "Tiktok",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
+      "type": "selector",
       "tag": "Microsoft",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
+      "type": "selector",
       "tag": "Download",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
+      "type": "selector",
       "tag": "Speedtest",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
+      "type": "selector",
       "tag": "Viu",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
-      "tag": "Emby",
       "type": "selector",
-      "interrupt_exist_connections": true,
-      "outbounds": []
-    },
-    {
       "tag": "HK",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
+      "type": "selector",
+      "tag": "Emby",
+      "outbounds": []
+    },
+    {
+      "type": "selector",
       "tag": "GitHub",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
+      "type": "selector",
       "tag": "US",
-      "type": "selector",
-      "interrupt_exist_connections": true,
       "outbounds": []
     },
     {
-      "tag": "Fallback",
       "type": "selector",
-      "interrupt_exist_connections": true,
+      "tag": "Fallback",
       "outbounds": []
     },
     {
@@ -585,6 +704,46 @@
             "mode": "or",
             "rules": [
               {
+                "rule_set": [
+                  "youtube",
+                  "netflix",
+                  "google",
+                  "googlefcm",
+                  "socialmedia",
+                  "ecommerce",
+                  "forum",
+                  "telegram",
+                  "apple"
+                ],
+                "invert": true
+              },
+              {
+                "rule_set": "custom-direct-ips"
+              },
+              {
+                "type": "logical",
+                "mode": "or",
+                "rules": [
+                  {
+                    "type": "logical",
+                    "mode": "or",
+                    "rules": [
+                      {
+                        "rule_set": [
+                          "tencent"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "logical",
+            "mode": "or",
+            "rules": [
+              {
                 "clash_mode": "Non-CN"
               },
               {
@@ -592,16 +751,25 @@
                 "mode": "and",
                 "rules": [
                   {
-                    "clash_mode": "GFWList"
+                    "clash_mode": "Direct",
+                    "invert": true
                   },
                   {
-                    "rule_set": [
-                      "gfw",
-                      "gfwlist-custom-domains",
-                      "geoip-telegram",
-                      "gfwlist-custom-ips"
-                    ],
-                    "invert": true
+                    "type": "logical",
+                    "mode": "or",
+                    "rules": [
+                      {
+                        "type": "logical",
+                        "mode": "or",
+                        "rules": [
+                          {
+                            "rule_set": [
+                              "tencent"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -613,27 +781,7 @@
         "no_drop": true
       },
       {
-        "type": "logical",
-        "mode": "or",
-        "rules": [
-          {
-            "domain_suffix": "push.apple.com"
-          },
-          {
-            "rule_set": "geoip-telegram"
-          }
-        ],
-        "invert": true,
-        "action": "sniff",
-        "sniffer": [
-          "http",
-          "tls",
-          "stun",
-          "quic",
-          "dns",
-          "bittorrent"
-        ],
-        "timeout": "200ms"
+        "action": "sniff"
       },
       {
         "type": "logical",
@@ -688,15 +836,6 @@
         "outbound": "direct"
       },
       {
-        "rule_set": [
-          "adrules",
-          "geosite-dnsblock"
-        ],
-        "action": "reject",
-        "method": "default",
-        "no_drop": true
-      },
-      {
         "type": "logical",
         "mode": "or",
         "rules": [
@@ -704,11 +843,22 @@
             "port": 853
           },
           {
-            "protocol": "quic"
+            "protocol": [
+              "stun",
+              "quic"
+            ]
           }
         ],
         "action": "reject",
         "no_drop": true
+      },
+      {
+        "network": "icmp",
+        "action": "resolve"
+      },
+      {
+        "network": "icmp",
+        "outbound": "direct"
       },
       {
         "clash_mode": "Direct",
@@ -716,23 +866,9 @@
         "outbound": "direct"
       },
       {
-        "type": "logical",
-        "mode": "and",
-        "rules": [
-          {
-            "clash_mode": "Global",
-            "invert": true
-          },
-          {
-            "rule_set": [
-              "custom-direct-domains",
-              "custom-direct-ips",
-              "geosite-wise",
-              "apple",
-              "apple-cn",
-              "apple-proxy"
-            ]
-          }
+        "rule_set": [
+          "custom-direct-domains",
+          "custom-direct-ips"
         ],
         "action": "route",
         "outbound": "direct"
@@ -773,7 +909,7 @@
       {
         "rule_set": [
           "telegram",
-          "geoip-telegram"
+          "telegram-ip"
         ],
         "action": "route",
         "outbound": "Telegram"
@@ -820,7 +956,9 @@
         "rule_set": [
           "google",
           "googlefcm",
-          "paypal"
+          "paypal",
+          "apple",
+          "apple-cn"
         ],
         "action": "route",
         "outbound": "Google"
@@ -855,21 +993,14 @@
         "outbound": "Fallback"
       },
       {
-        "type": "logical",
-        "mode": "and",
-        "rules": [
-          {
-            "clash_mode": "GFWList"
-          },
-          {
-            "rule_set": [
-              "gfw",
-              "gfwlist-custom-domains",
-              "geoip-telegram",
-              "gfwlist-custom-ips"
-            ],
-            "invert": true
-          }
+      	"inbound": "mixed-in", 
+      	"action": "resolve"
+      },
+      {
+        "rule_set": [
+          "geosite-wise",
+          "tencent",
+          "private"
         ],
         "action": "route",
         "outbound": "direct"
@@ -888,8 +1019,7 @@
               {
                 "rule_set": [
                   "geosite-geolocation-cn",
-                  "ext-cn-domain",
-                  "tencent"
+                  "ext-cn-domain"
                 ]
               },
               {
@@ -908,33 +1038,12 @@
         ],
         "action": "route",
         "outbound": "direct"
-      },
-      {
-        "clash_mode": "Global",
-        "action": "route",
-        "outbound": "proxy"
       }
     ],
     "rule_set": [
       {
         "tag": [
-          "geosite-geolocation-cn",
-          "geosite-geolocation-!cn",
-          "geosite-wise",
-          "geosite-nodeseek",
-          "geosite-linuxdo",
-          "geosite-jetbrains@cn"
-        ],
-        "type": "remote",
-        "format": "binary",
-        "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/{tag}.srs",
-        "update_interval": "1d"
-      },
-      {
-        "tag": [
           "private",
-          "gfw",
-          "adrules",
           "ai",
           "speedtest",
           "bahamut",
@@ -950,7 +1059,6 @@
           "socialmedia",
           "ecommerce",
           "forum",
-          "apple-proxy",
           "apple",
           "apple-cn",
           "onedrive",
@@ -959,6 +1067,20 @@
         "type": "remote",
         "format": "binary",
         "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/QuixoticHeart/rule-set/refs/heads/ruleset/singbox/version5/{tag}.srs",
+        "update_interval": "1d"
+      },
+      {
+        "tag": [
+          "geosite-geolocation-cn",
+          "geosite-geolocation-!cn",
+          "geosite-wise",
+          "geosite-nodeseek",
+          "geosite-linuxdo",
+          "geosite-jetbrains@cn"
+        ],
+        "type": "remote",
+        "format": "binary",
+        "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/{tag}.srs",
         "update_interval": "1d"
       },
       {
@@ -977,34 +1099,6 @@
         "update_interval": "1d"
       },
       {
-        "tag": "geoip-cn",
-        "type": "remote",
-        "format": "binary",
-        "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs",
-        "update_interval": "1d"
-      },
-      {
-        "tag": "geoip-telegram",
-        "type": "remote",
-        "format": "binary",
-        "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geoip/telegram.srs",
-        "update_interval": "1d"
-      },
-      {
-        "tag": "ext-cn-domain",
-        "type": "remote",
-        "format": "binary",
-        "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/xmdhs/cn-domain-list/rule-set/ext-cn-list.srs",
-        "update_interval": "1d"
-      },
-      {
-        "tag": "geosite-dnsblock",
-        "type": "remote",
-        "format": "binary",
-        "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/tmby/sing-box-dns-filter/refs/heads/main/geosite-dnsblock.srs",
-        "update_interval": "1d"
-      },
-      {
         "tag": [
           "ViuTV",
           "MicrosoftEdge"
@@ -1012,6 +1106,27 @@
         "type": "remote",
         "format": "binary",
         "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/senshinya/singbox_ruleset/main/rule/{tag}/{tag}.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "geoip-cn",
+        "format": "binary",
+        "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "ext-cn-domain",
+        "format": "binary",
+        "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/xmdhs/cn-domain-list/rule-set/ext-cn-list.srs",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "telegram-ip",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://ghgc.himantou.com/https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geoip/telegram.srs",
         "update_interval": "1d"
       },
       {
@@ -1031,9 +1146,7 @@
         "rules": [
           {
             "domain_suffix": [
-              "hizeyao.com",
-              "gstatic.com",
-              "googleapis.com"
+              "hikomari.himantou.com"
             ]
           }
         ]
@@ -1055,15 +1168,7 @@
         "rules": [
           {
             "domain_suffix": [
-              ".cn",
-              "tello.com",
-              "console.po0.io",
-              "exception.site",
-              "quanxiaoha.com",
-              "img.quanxiaoha.com",
-              "rouzao.com",
-              "sd2000.com",
-              "rumt-zh.com"
+              "tello.com"
             ]
           }
         ]
@@ -1074,8 +1179,8 @@
         "rules": [
           {
             "ip_cidr": [
-              "82.40.32.210/32",
               "150.158.118.237/32",
+              "82.40.32.210/32",
               "38.55.111.169/32",
               "124.221.69.228/32"
             ]
@@ -1083,7 +1188,7 @@
         ]
       }
     ],
-    "final": "proxy",
+    "final": "Proxy",
     "find_process": false,
     "auto_detect_interface": true,
     "default_http_client": "rule-set-download",
@@ -1096,8 +1201,5 @@
     "clash_api": {
       "default_mode": "Non-CN"
     }
-  },
-  "certificate": {
-    "store": "chrome"
   }
 }
