@@ -23,7 +23,7 @@
         "path": "/dns-query",
         "tls": {
           "enabled": true,
-          "server_name": "dns.alidns"
+          "server_name": "dns.alidns.com"
         }
       },
       {
