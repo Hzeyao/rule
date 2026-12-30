@@ -102,6 +102,7 @@
                           {
                             "rule_set": [
                               "ext-cn-domain",
+                              "tencent",
                               "geosite-wise",
                               "apple",
                               "apple-cn"
@@ -186,6 +187,7 @@
                       {
                         "rule_set": [
                           "ext-cn-domain",
+                          "tencent",
                           "geosite-wise",
                           "apple",
                           "apple-cn"
@@ -272,6 +274,7 @@
                       {
                         "rule_set": [
                           "ext-cn-domain",
+                          "tencent",
                           "geosite-wise",
                           "apple",
                           "apple-cn"
@@ -295,6 +298,7 @@
                     "rule_set": [
                       "gfwlist-custom-domains",
                       "ext-cn-domain",
+                      "tencent",
                       "geosite-wise",
                       "apple",
                       "apple-cn",
@@ -371,6 +375,7 @@
                   {
                     "rule_set": [
                       "ext-cn-domain",
+                      "tencent",
                       "geosite-wise",
                       "apple",
                       "apple-cn"
@@ -708,8 +713,11 @@
             "rules": [
               {
                 "rule_set": [
+                  "tencent",
                   "geosite-geolocation-cn",
-                  "ext-cn-domain"
+                  "ext-cn-domain",
+                  "apple",
+                  "apple-cn"
                 ]
               },
               {
@@ -795,6 +803,7 @@
                     "rules": [
                       {
                         "rule_set": [
+                          "tencent",
                           "apple"
                         ]
                       }
@@ -829,6 +838,7 @@
                         "rules": [
                           {
                             "rule_set": [
+                              "tencent",
                               "apple"
                             ]
                           }
@@ -1060,6 +1070,7 @@
       {
         "rule_set": [
           "geosite-wise",
+          "tencent",
           "private",
           "apple",
           "apple-cn"
@@ -1150,6 +1161,7 @@
       {
         "tag": [
           "pikpak",
+          "tencent",
           "telegram",
           "viu",
           "twitch",
