@@ -97,6 +97,7 @@
                           {
                             "rule_set": [
                               "ext-cn-domain",
+                              "tencent",
                               "apple",
                               "apple-cn"
                             ]
@@ -173,6 +174,7 @@
                       {
                         "rule_set": [
                           "ext-cn-domain",
+                          "tencent",
                           "apple",
                           "apple-cn"
                         ]
@@ -251,6 +253,7 @@
                       {
                         "rule_set": [
                           "ext-cn-domain",
+                          "tencent",
                           "apple",
                           "apple-cn"
                         ]
@@ -272,6 +275,7 @@
                   {
                     "rule_set": [
                       "gfwlist-custom-domains",
+                      "tencent",
                       "ext-cn-domain",
                       "apple",
                       "apple-cn",
@@ -341,6 +345,7 @@
                   {
                     "rule_set": [
                       "ext-cn-domain",
+                      "tencent",
                       "apple",
                       "apple-cn"
                     ]
@@ -692,6 +697,7 @@
                     "rules": [
                       {
                         "rule_set": [
+                          "tencent",
                           "apple"
                         ]
                       }
@@ -726,6 +732,7 @@
                         "rules": [
                           {
                             "rule_set": [
+                              "tencent",
                               "apple"
                             ]
                           }
@@ -938,6 +945,7 @@
               {
                 "rule_set": [
                   "geosite-geolocation-cn",
+                  "tencent",
                   "private",
                   "ext-cn-domain"
                 ]
@@ -1001,6 +1009,7 @@
       },
       {
         "tag": [
+          "tencent",
           "telegram",
           "twitch",
           "jetbrains",
