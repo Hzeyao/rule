@@ -990,6 +990,14 @@
       },
       {
         "rule_set": [
+          "geosite-nodeseek",
+          "geosite-linuxdo"
+        ],
+        "action": "route",
+        "outbound": "Fallback"
+      },
+      {
+        "rule_set": [
           "ecommerce",
           "socialmedia",
           "forum"
@@ -1000,9 +1008,7 @@
       {
         "rule_set": [
           "gfwlist-custom-domains",
-          "gfwlist-custom-ips",
-          "geosite-nodeseek",
-          "geosite-linuxdo"
+          "gfwlist-custom-ips"
         ],
         "action": "route",
         "outbound": "Fallback"
