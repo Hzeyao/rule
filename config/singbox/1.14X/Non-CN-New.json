@@ -1223,7 +1223,8 @@
   },
   "experimental": {
     "cache_file": {
-      "enabled": true
+      "enabled": true,
+      "store_dns": true
     },
     "clash_api": {
       "default_mode": "Non-CN"
