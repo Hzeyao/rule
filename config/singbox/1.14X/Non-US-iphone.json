@@ -633,12 +633,9 @@
     {
       "type": "selector",
       "tag": "Download",
-      "outbounds": []
-    },
-    {
-      "type": "selector",
-      "tag": "Speedtest",
-      "outbounds": []
+      "outbounds": [
+        "direct"
+      ]
     },
     {
       "type": "selector",
@@ -652,7 +649,7 @@
     },
     {
       "type": "selector",
-      "tag": "Emby",
+      "tag": "US",
       "outbounds": []
     },
     {
@@ -662,7 +659,12 @@
     },
     {
       "type": "selector",
-      "tag": "US",
+      "tag": "Emby",
+      "outbounds": []
+    },
+    {
+      "type": "selector",
+      "tag": "Speedtest",
       "outbounds": []
     },
     {
