@@ -919,6 +919,7 @@
         "rule_set": [
           "ecommerce",
           "socialmedia",
+          "crypto",
           "forum"
         ],
         "action": "route",
@@ -927,8 +928,7 @@
       {
         "rule_set": [
           "gfwlist-custom-domains",
-          "gfwlist-custom-ips",
-          "crypto"
+          "gfwlist-custom-ips"
         ],
         "action": "route",
         "outbound": "Fallback"
