@@ -635,21 +635,13 @@
     {
       "type": "selector",
       "tag": "Download",
-      "outbounds": []
-    },
-    {
-      "type": "selector",
-      "tag": "Speedtest",
-      "outbounds": []
+      "outbounds": [
+        "direct"
+      ]
     },
     {
       "type": "selector",
       "tag": "Viu",
-      "outbounds": []
-    },
-    {
-      "type": "selector",
-      "tag": "HK",
       "outbounds": []
     },
     {
@@ -664,7 +656,17 @@
     },
     {
       "type": "selector",
+      "tag": "HK",
+      "outbounds": []
+    },
+    {
+      "type": "selector",
       "tag": "US",
+      "outbounds": []
+    },
+    {
+      "type": "selector",
+      "tag": "Speedtest",
       "outbounds": []
     },
     {
